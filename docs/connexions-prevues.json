@@ -1,0 +1,1713 @@
+{
+  "U1": {
+    "value": "ESP32-WROOM-32E-N8R2",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:ESP32-WROOM-32E-R2",
+    "pins": {
+      "2": "+3V3",
+      "3": "MAIN_EN",
+      "4": "KEY_LEFT",
+      "5": "KEY_RIGHT",
+      "6": "KEY_UP",
+      "7": "KEY_DOWN",
+      "8": "VOL_ADC",
+      "9": "BAT_ADC",
+      "10": "I2S_LRCK",
+      "11": "I2S_BCLK",
+      "12": "I2S_DATA",
+      "13": "KEY_B",
+      "14": null,
+      "16": "KEY_A",
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": null,
+      "22": null,
+      "23": null,
+      "24": null,
+      "25": "MAIN_BOOT_N",
+      "26": "TFT_BL",
+      "27": "PSRAM_CS",
+      "28": "TFT_CS_N",
+      "29": "MAIN_SD_CS_N",
+      "30": "SPI_SCK",
+      "31": "SPI_MISO",
+      "32": null,
+      "33": "TFT_DC",
+      "34": "MAIN_RX",
+      "35": "MAIN_TX",
+      "36": "AUDIO_EN",
+      "37": "SPI_MOSI",
+      "1": "GND",
+      "15": "GND",
+      "38": "GND",
+      "39": "GND"
+    },
+    "footprint": "Project:ESP32-WROOM-32E",
+    "on_board": true
+  },
+  "U2": {
+    "value": "ESP32-S3-MINI-1-N8",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:ESP32-S3-MINI-1",
+    "pins": {
+      "1": "GND",
+      "2": "GND",
+      "3": "+3V3",
+      "4": "USB_BOOT_N",
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": "CHG_EN1",
+      "9": "CHG_EN2",
+      "10": "USB_PRESENT_N",
+      "11": "CHG_STATUS_N",
+      "12": "MAIN_RX",
+      "13": "MAIN_TX",
+      "14": "USB_SD_CS_N",
+      "15": "USB_SD_MOSI",
+      "16": "USB_SD_SCK",
+      "17": "USB_SD_MISO",
+      "18": "SD_SEL",
+      "19": "SD_OE_N",
+      "20": "MAIN_RST_HOLD",
+      "21": "MAIN_BOOT_HOLD",
+      "22": null,
+      "23": "USB_DM",
+      "24": "USB_DP",
+      "25": null,
+      "26": null,
+      "27": null,
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": null,
+      "32": null,
+      "33": null,
+      "34": null,
+      "35": null,
+      "36": null,
+      "37": null,
+      "38": null,
+      "39": null,
+      "40": null,
+      "41": null,
+      "42": "GND",
+      "43": "GND",
+      "44": null,
+      "45": "USB_EN",
+      "46": "GND",
+      "47": "GND",
+      "48": "GND",
+      "49": "GND",
+      "50": "GND",
+      "51": "GND",
+      "52": "GND",
+      "53": "GND",
+      "54": "GND",
+      "55": "GND",
+      "56": "GND",
+      "57": "GND",
+      "58": "GND",
+      "59": "GND",
+      "60": "GND",
+      "61": "GND",
+      "62": "GND",
+      "63": "GND",
+      "64": "GND",
+      "65": "GND"
+    },
+    "footprint": "Project:ESP32-S2-MINI-1",
+    "on_board": true
+  },
+  "C1": {
+    "value": "10uF 10V",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C2": {
+    "value": "100nF 10V",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C3": {
+    "value": "10uF 10V",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C4": {
+    "value": "100nF 10V",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "R7": {
+    "value": "10k",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_EN"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C41": {
+    "value": "1uF 10V",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "USB_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "SW3": {
+    "value": "RESET U2",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "USB_EN",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R8": {
+    "value": "10k",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_BOOT_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW4": {
+    "value": "BOOT U2",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "USB_BOOT_N",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R44": {
+    "value": "10k",
+    "sheet": "01_Controle.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "PSRAM_CS"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "U6": {
+    "value": "BQ24074RGTR",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:BQ24074RGT",
+    "pins": {
+      "1": "NTC_BAT",
+      "2": "VBAT",
+      "3": "VBAT",
+      "4": "GND",
+      "5": "CHG_EN2",
+      "6": "CHG_EN1",
+      "7": null,
+      "8": "GND",
+      "9": "CHG_STATUS_N",
+      "10": "SYS",
+      "11": "SYS",
+      "12": "ILIM",
+      "13": "VBUS",
+      "14": "TMR",
+      "15": "ITERM",
+      "16": "ISET",
+      "17": "GND"
+    },
+    "footprint": "Project:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "on_board": true
+  },
+  "J2": {
+    "value": "LiPo protegee + NTC externe",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:Conn_01x03",
+    "pins": {
+      "1": "VBAT",
+      "2": "GND",
+      "3": "NTC_BAT"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "NTC1": {
+    "value": "10k 103AT sur cellule",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:Thermistor_NTC",
+    "pins": {
+      "1": "NTC_BAT",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "C5": {
+    "value": "4.7uF 10V",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C6": {
+    "value": "10uF 10V",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "VBAT",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C7": {
+    "value": "10uF 10V",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "SYS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "R12": {
+    "value": "3k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "ITERM",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R14": {
+    "value": "68k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "TMR",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R13": {
+    "value": "3.3k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "ILIM",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R11": {
+    "value": "3k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "ISET",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R15": {
+    "value": "100k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "CHG_EN1",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R16": {
+    "value": "100k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "CHG_EN2",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R17": {
+    "value": "10k",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "CHG_STATUS_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "#FLG01": {
+    "value": "PWR_FLAG",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:PWR_FLAG",
+    "pins": {
+      "1": "VBUS"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "#FLG02": {
+    "value": "PWR_FLAG",
+    "sheet": "02_Alimentation.kicad_sch",
+    "symbol": "Project:PWR_FLAG",
+    "pins": {
+      "1": "GND"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "J1": {
+    "value": "USB-C USB2 peripherique",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:USB_C_Receptacle_USB2.0_16P",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": "CONN_DP",
+      "A7": "CONN_DM",
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": "CONN_DP",
+      "B7": "CONN_DM",
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "U8": {
+    "value": "USBLC6-2SC6",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:USBLC6-2SC6",
+    "pins": {
+      "1": "CONN_DP",
+      "2": "GND",
+      "3": "CONN_DM",
+      "4": "ESD_DM",
+      "5": "VBUS",
+      "6": "ESD_DP"
+    },
+    "footprint": "Project:SOT-23-6",
+    "on_board": true
+  },
+  "R24": {
+    "value": "22R",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "ESD_DP",
+      "2": "USB_DP"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R25": {
+    "value": "22R",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "ESD_DM",
+      "2": "USB_DM"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R1": {
+    "value": "5.1k 1%",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R2": {
+    "value": "5.1k 1%",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "Q1": {
+    "value": "2N7002",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:2N7002",
+    "pins": {
+      "1": "MAIN_RST_HOLD",
+      "2": "GND",
+      "3": "MAIN_EN"
+    },
+    "footprint": "Project:SOT-23",
+    "on_board": true
+  },
+  "R5": {
+    "value": "100k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "MAIN_RST_HOLD",
+      "2": "+3V3"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R3": {
+    "value": "10k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "MAIN_EN"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "Q2": {
+    "value": "2N7002",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:2N7002",
+    "pins": {
+      "1": "MAIN_BOOT_HOLD",
+      "2": "GND",
+      "3": "MAIN_BOOT_N"
+    },
+    "footprint": "Project:SOT-23",
+    "on_board": true
+  },
+  "R6": {
+    "value": "100k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "MAIN_BOOT_HOLD",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R4": {
+    "value": "10k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "MAIN_BOOT_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C40": {
+    "value": "1uF 10V",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "MAIN_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "SW1": {
+    "value": "RESET U1",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "MAIN_EN",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "SW2": {
+    "value": "BOOT U1",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "MAIN_BOOT_N",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "Q3": {
+    "value": "2N7002",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:2N7002",
+    "pins": {
+      "1": "VBUS_GATE",
+      "2": "GND",
+      "3": "USB_PRESENT_N"
+    },
+    "footprint": "Project:SOT-23",
+    "on_board": true
+  },
+  "R26": {
+    "value": "100k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "VBUS",
+      "2": "VBUS_GATE"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R27": {
+    "value": "1M",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "VBUS_GATE",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R28": {
+    "value": "10k",
+    "sheet": "03_USB.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "USB_PRESENT_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "U3": {
+    "value": "SN74CB3Q3257PWR",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:SN74CB3Q3257_P1",
+    "pins": {
+      "2": "SPI_SCK",
+      "3": "USB_SD_SCK",
+      "5": "SPI_MOSI",
+      "6": "USB_SD_MOSI",
+      "11": "SPI_MISO",
+      "10": "USB_SD_MISO",
+      "14": "MAIN_SD_CS_N",
+      "13": "USB_SD_CS_N",
+      "1": "SD_SEL",
+      "15": "SD_OE_N",
+      "4": "SD_CLK",
+      "7": "SD_CMD",
+      "9": "SD_DAT0",
+      "12": "SD_CS_N",
+      "16": "+3V3",
+      "8": "GND"
+    },
+    "footprint": "Project:TSSOP-16_4.4x5mm_P0.65mm",
+    "on_board": true
+  },
+  "J3": {
+    "value": "microSD SPI",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:MicroSD_SPI_P1",
+    "pins": {
+      "5": "SD_CLK",
+      "3": "SD_CMD",
+      "7": "SD_DAT0",
+      "2": "SD_CS_N",
+      "1": "SD_DAT2",
+      "8": "SD_DAT1",
+      "4": "+3V3",
+      "6": "GND",
+      "SH": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R29": {
+    "value": "47k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_CMD"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R30": {
+    "value": "47k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT0"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R33": {
+    "value": "47k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_CS_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R32": {
+    "value": "47k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT2"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R31": {
+    "value": "47k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_DAT1"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R9": {
+    "value": "100k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "SD_SEL",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R10": {
+    "value": "100k",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "SD_OE_N"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C33": {
+    "value": "4.7uF 10V",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C34": {
+    "value": "100nF 10V",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C35": {
+    "value": "100nF 10V",
+    "sheet": "04_MicroSD.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "U4": {
+    "value": "PCM5102APWR",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:PCM5102A_P1",
+    "pins": {
+      "13": "I2S_BCLK",
+      "14": "I2S_DATA",
+      "15": "I2S_LRCK",
+      "17": "AUDIO_EN",
+      "12": "GND",
+      "10": "GND",
+      "11": "GND",
+      "16": "GND",
+      "6": "RAW_L",
+      "7": "RAW_R",
+      "2": "DAC_CP_P",
+      "4": "DAC_CP_M",
+      "18": "DAC_LDO",
+      "5": "DAC_VNEG",
+      "20": "+3V3",
+      "1": "+3V3A",
+      "8": "+3V3A",
+      "3": "GND",
+      "19": "GND",
+      "9": "GND"
+    },
+    "footprint": "Project:TSSOP-20_4.4x6.5mm_P0.65mm",
+    "on_board": true
+  },
+  "U5": {
+    "value": "PAM8908JER",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:PAM8908_P1",
+    "pins": {
+      "13": "AUDIO_EN",
+      "2": "IN_LP",
+      "1": "IN_LN",
+      "3": "IN_RP",
+      "4": "IN_RN",
+      "6": "GND",
+      "7": "GND",
+      "11": "PAM_CP_P",
+      "9": "PAM_CP_M",
+      "16": "HP_L",
+      "5": "HP_R",
+      "12": "PAM_POS",
+      "8": "PAM_NEG",
+      "14": "+3V3A",
+      "17": "GND",
+      "10": "GND",
+      "15": "GND"
+    },
+    "footprint": "Project:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm",
+    "on_board": true
+  },
+  "J4": {
+    "value": "Jack stereo TRS 3.5mm",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:Jack_TRS_P1",
+    "pins": {
+      "1": "HP_L",
+      "2": "HP_R",
+      "3": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R22": {
+    "value": "470R",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "RAW_L",
+      "2": "FILT_L"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C23": {
+    "value": "2.2nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "FILT_L",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C25": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C_H",
+    "pins": {
+      "1": "FILT_L",
+      "2": "IN_LP"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "R23": {
+    "value": "470R",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "RAW_R",
+      "2": "FILT_R"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C24": {
+    "value": "2.2nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "FILT_R",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C26": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C_H",
+    "pins": {
+      "1": "FILT_R",
+      "2": "IN_RP"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C27": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C_H_R",
+    "pins": {
+      "1": "IN_LN",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C28": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C_H_R",
+    "pins": {
+      "1": "IN_RN",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C20": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "DAC_CP_P",
+      "2": "DAC_CP_M"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C21": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "DAC_VNEG",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C22": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C_H",
+    "pins": {
+      "1": "DAC_LDO",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C32": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "PAM_CP_P",
+      "2": "PAM_CP_M"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C30": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "PAM_POS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C31": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "PAM_NEG",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "R21": {
+    "value": "100k",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "AUDIO_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "FB1": {
+    "value": "600R@100MHz >=200mA",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:FB_H",
+    "pins": {
+      "1": "+3V3",
+      "2": "+3V3A"
+    },
+    "footprint": "Project:L_0603_1608Metric",
+    "on_board": true
+  },
+  "C14": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C15": {
+    "value": "100nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C16": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C17": {
+    "value": "100nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C18": {
+    "value": "1uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C19": {
+    "value": "100nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C12": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C13": {
+    "value": "100nF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C29": {
+    "value": "2.2uF 10V",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3A",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "#FLG03": {
+    "value": "PWR_FLAG",
+    "sheet": "05_Audio.kicad_sch",
+    "symbol": "Project:PWR_FLAG",
+    "pins": {
+      "1": "+3V3A"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "U7": {
+    "value": "TPS61085DGKR",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:TPS61085DGK_P1",
+    "pins": {
+      "6": "SYS",
+      "3": "REG_EN",
+      "7": "SYS",
+      "5": "BOOST_SW",
+      "2": "BOOST_FB",
+      "1": "BOOST_COMP",
+      "8": "BOOST_SS",
+      "4": "GND"
+    },
+    "footprint": "Project:VSSOP-8_3x3mm_P0.65mm",
+    "on_board": true
+  },
+  "U9": {
+    "value": "TLV62569DBVR",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:TLV62569DBV_P1",
+    "pins": {
+      "4": "+5V_BOOST",
+      "1": "BUCK_EN",
+      "3": "BUCK_SW",
+      "5": "REG_FB",
+      "2": "GND"
+    },
+    "footprint": "Project:SOT-23-5",
+    "on_board": true
+  },
+  "L1": {
+    "value": "4.7uH Isat>=4A",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:L_H",
+    "pins": {
+      "1": "SYS",
+      "2": "BOOST_SW"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "L2": {
+    "value": "2.2uH Isat>=3.5A",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:L_H",
+    "pins": {
+      "1": "BUCK_SW",
+      "2": "+3V3"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "D1": {
+    "value": "SS24 2A 40V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:Schottky_H",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "BOOST_SW"
+    },
+    "footprint": "Project:D_SMA",
+    "on_board": true
+  },
+  "C8": {
+    "value": "10uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "SYS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C11": {
+    "value": "1uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "SYS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C44": {
+    "value": "22uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "GND"
+    },
+    "footprint": "Project:C_1206_3216Metric",
+    "on_board": true
+  },
+  "C46": {
+    "value": "22uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "GND"
+    },
+    "footprint": "Project:C_1206_3216Metric",
+    "on_board": true
+  },
+  "C47": {
+    "value": "4.7uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C48": {
+    "value": "100nF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "R18": {
+    "value": "54.9k 1%",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+5V_BOOST",
+      "2": "BOOST_FB"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R19": {
+    "value": "18.2k 1%",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "BOOST_FB",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R48": {
+    "value": "13k",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "BOOST_COMP",
+      "2": "BOOST_RC"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C43": {
+    "value": "3.3nF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "BOOST_RC",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C42": {
+    "value": "100nF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "BOOST_SS",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "C9": {
+    "value": "10uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C10": {
+    "value": "100nF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "R46": {
+    "value": "330k 1%",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "REG_FB"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R47": {
+    "value": "73.2k 1%",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "REG_FB",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW11": {
+    "value": "MARCHE / ARRET",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:SW_SPST",
+    "pins": {
+      "1": "SYS",
+      "2": "REG_EN"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R20": {
+    "value": "100k",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "REG_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R49": {
+    "value": "100k",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "REG_EN",
+      "2": "BUCK_EN"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C45": {
+    "value": "1uF 10V",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "BUCK_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "R50": {
+    "value": "1M",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "BUCK_EN",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "#FLG04": {
+    "value": "PWR_FLAG",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:PWR_FLAG",
+    "pins": {
+      "1": "+5V_BOOST"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "#FLG05": {
+    "value": "PWR_FLAG",
+    "sheet": "06_Regulation.kicad_sch",
+    "symbol": "Project:PWR_FLAG",
+    "pins": {
+      "1": "+3V3"
+    },
+    "footprint": "",
+    "on_board": false
+  },
+  "J5": {
+    "value": "Waveshare 18366 - ILI9341",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:Conn_01x08",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "SPI_MOSI",
+      "4": "SPI_SCK",
+      "5": "TFT_CS_N",
+      "6": "TFT_DC",
+      "7": "MAIN_EN",
+      "8": "TFT_BL"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "C36": {
+    "value": "2.2uF 10V",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0805_2012Metric",
+    "on_board": true
+  },
+  "C37": {
+    "value": "100nF 10V",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "R43": {
+    "value": "100k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "TFT_BL",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R34": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_UP"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW5": {
+    "value": "UP",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_UP",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R35": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_DOWN"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW6": {
+    "value": "DOWN",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_DOWN",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R36": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_LEFT"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW7": {
+    "value": "LEFT",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_LEFT",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R37": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_RIGHT"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW8": {
+    "value": "RIGHT",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_RIGHT",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R38": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_A"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW9": {
+    "value": "A",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_A",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R39": {
+    "value": "10k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "KEY_B"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "SW10": {
+    "value": "B",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:SW_Push",
+    "pins": {
+      "1": "KEY_B",
+      "2": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R45": {
+    "value": "2.2k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "+3V3",
+      "2": "VOL_TOP"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "RV1": {
+    "value": "10k lineaire slider",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R_Potentiometer",
+    "pins": {
+      "1": "VOL_TOP",
+      "2": "VOL_WIPER",
+      "3": "GND"
+    },
+    "footprint": "",
+    "on_board": true
+  },
+  "R42": {
+    "value": "1k",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R_H",
+    "pins": {
+      "1": "VOL_WIPER",
+      "2": "VOL_ADC"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C38": {
+    "value": "100nF 10V",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "VOL_ADC",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  },
+  "R40": {
+    "value": "330k 1%",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "VBAT",
+      "2": "BAT_ADC"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R41": {
+    "value": "220k 1%",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "C39": {
+    "value": "100nF 10V",
+    "sheet": "07_Interface.kicad_sch",
+    "symbol": "Project:C",
+    "pins": {
+      "1": "BAT_ADC",
+      "2": "GND"
+    },
+    "footprint": "Project:C_0603_1608Metric",
+    "on_board": true
+  }
+}

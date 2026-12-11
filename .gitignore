@@ -1,0 +1,18 @@
+# Etat de l'interface et fichiers temporaires KiCad
+*.kicad_prl
+*.kicad_pcb.lck
+*.kicad_sch.lck
+*.lck
+~$*
+_autosave-*
+*.bak
+*.bck
+*-backups/
+fp-info-cache
+
+# Exports regenerables
+output/
+
+# Systeme
+Thumbs.db
+.DS_Store
