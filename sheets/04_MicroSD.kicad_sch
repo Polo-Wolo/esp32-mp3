@@ -1135,7 +1135,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 133.35) (xy 168.91 138.43)
+			(xy 168.91 133.35) (xy 168.91 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1155,7 +1155,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 133.35) (xy 184.15 138.43)
+			(xy 184.15 133.35) (xy 184.15 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1355,7 +1355,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 146.05) (xy 168.91 148.59)
+			(xy 168.91 144.78) (xy 168.91 148.59)
 		)
 		(stroke
 			(width 0)
@@ -1405,7 +1405,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 146.05) (xy 184.15 148.59)
+			(xy 184.15 144.78) (xy 184.15 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2401,7 +2401,7 @@
 	)
 	(symbol
 		(lib_id "Project:C")
-		(at 184.15 142.24 0)
+		(at 184.15 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2411,7 +2411,7 @@
 		(dnp no)
 		(uuid "5db60395-6241-58e8-84ef-efb6a63c0253")
 		(property "Reference" "C34"
-			(at 187.96 140.97 0)
+			(at 187.96 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2422,7 +2422,7 @@
 			)
 		)
 		(property "Value" "100nF 10V"
-			(at 187.96 143.51 0)
+			(at 187.96 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2433,7 +2433,7 @@
 			)
 		)
 		(property "Footprint" "Project:C_0603_1608Metric"
-			(at 184.15 142.24 0)
+			(at 184.15 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2444,7 +2444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 142.24 0)
+			(at 184.15 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2455,7 +2455,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.15 142.24 0)
+			(at 184.15 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3278,7 +3278,7 @@
 	)
 	(symbol
 		(lib_id "Project:C")
-		(at 168.91 142.24 0)
+		(at 168.91 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3288,7 +3288,7 @@
 		(dnp no)
 		(uuid "de21a336-a6fd-5e52-a7d0-5f3bcc8a40f3")
 		(property "Reference" "C33"
-			(at 172.72 140.97 0)
+			(at 172.72 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3299,7 +3299,7 @@
 			)
 		)
 		(property "Value" "4.7uF 10V"
-			(at 172.72 143.51 0)
+			(at 172.72 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3310,7 +3310,7 @@
 			)
 		)
 		(property "Footprint" "Project:C_0805_2012Metric"
-			(at 168.91 142.24 0)
+			(at 168.91 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3321,7 +3321,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 142.24 0)
+			(at 168.91 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3332,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 142.24 0)
+			(at 168.91 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
