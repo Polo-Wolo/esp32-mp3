@@ -1,7 +1,7 @@
 # KiCAD_MP3
 
-Projet de baladeur MP3, révision de conception P1 du 11/12/2026, vérifié avec KiCad 10.0.6.
-Le schéma comporte une vue d’ensemble et sept feuilles électriques : WROOM + USB S3,
+Projet de baladeur MP3, révision de conception P2 du 12/12/2026, vérifié avec KiCad 10.0.8.
+Le schéma comporte une vue d’ensemble et sept feuilles électriques : ESP32-S31 pour la lecture MP3, le stockage USB MSC et le Bluetooth A2DP,
 charge LiPo, microSD, casque stéréo, écran 2,4 pouces et commandes.
 L’alimentation utilise TPS61085DGKR + TLV62569DBVR ; les réseaux de passifs
 sont dessinés avec des connexions directes.

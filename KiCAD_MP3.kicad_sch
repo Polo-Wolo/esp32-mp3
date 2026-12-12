@@ -6,13 +6,13 @@
 	(paper "A3")
 	(title_block
 		(title "Baladeur MP3 - Bluetooth et casque")
-		(date "2026-12-11")
-		(rev "P1")
+		(date "2026-12-12")
+		(rev "P2")
 		(company "KiCAD_MP3")
 		(comment 1 "Prototype de conception - validation materielle et firmware requises")
 	)
 	(lib_symbols)
-	(text "BAL A - MP3 / microSD / Bluetooth A2DP Source / casque stereo\nArchitecture WROOM + S3 USB : schema electrique P1"
+	(text "BAL A - MP3 / microSD / Bluetooth A2DP Source / casque stereo\nArchitecture ESP32-S31 : schema electrique P2"
 		(exclude_from_sim no)
 		(at 20.32 20.32 0)
 		(effects
@@ -23,7 +23,7 @@
 		)
 		(uuid "01035396-2c8c-5fbc-975f-0c2249cea40f")
 	)
-	(text "WROOM-32E-N8R2 + S3-MINI-1-N8\nBluetooth A2DP Source + USB CDC/MSC"
+	(text "ESP32-S31-WROOM-1\nLecture MP3, Bluetooth A2DP Source et USB MSC"
 		(exclude_from_sim no)
 		(at 30.48 66.04 0)
 		(effects
@@ -34,7 +34,7 @@
 		)
 		(uuid "01866625-c120-580a-9c49-56c649f2870f")
 	)
-	(text "MicroSD SPI, SN74CB3Q3257\nIsolation et changement de proprietaire"
+	(text "microSD SDMMC 4 bits\nConnexion directe au S31"
 		(exclude_from_sim no)
 		(at 30.48 119.38 0)
 		(effects
@@ -45,7 +45,7 @@
 		)
 		(uuid "1a67a811-1772-5a2b-8064-04901a473be1")
 	)
-	(text "Les etiquettes globales relient les feuilles. Le PCB reste a concevoir.\nAlimentation : LiPo 1S protegee + USB-C ; power-path BQ24074, boost TPS61085 puis buck TLV62569.\nSD : un seul proprietaire a la fois, isolation materielle 4 lignes et protocole UART obligatoire.\nBibliotheques locales Project : symboles, empreintes attribuees et leurs modeles 3D embarques.\nConnecteurs, membranes, slider et inductances : empreintes a finaliser avant implantation."
+	(text "Les etiquettes globales relient les feuilles. Le PCB reste a concevoir.\nAlimentation : LiPo 1S protegee + USB-C ; power-path BQ24074, boost TPS61085 puis buck TLV62569.\nEn mode USB MSC, le firmware demonte le volume local avant de donner acces au PC.\nBibliotheques locales Project : symboles et empreintes.\nConnecteurs, membranes et inductances : empreintes a finaliser avant implantation."
 		(exclude_from_sim no)
 		(at 160.02 175.26 0)
 		(effects
@@ -56,7 +56,7 @@
 		)
 		(uuid "4c5211f8-3721-5be0-8784-8a2da9dcd3dd")
 	)
-	(text "Waveshare 2.4 pouces ILI9341\nCroix, A/B, slider volume, mesure batterie"
+	(text "Waveshare 2.4 pouces ILI9341\nCroix, A/B, volume +/-, mesure batterie"
 		(exclude_from_sim no)
 		(at 30.48 172.72 0)
 		(effects
@@ -67,7 +67,7 @@
 		)
 		(uuid "5e512419-39c0-5e3b-966f-0f0bc8b25249")
 	)
-	(text "USB-C USB2 peripherique\nESD, detection VBUS, boot / reset"
+	(text "USB-C USB2 OTG peripherique\nESD, detection VBUS, boot / reset"
 		(exclude_from_sim no)
 		(at 289.56 66.04 0)
 		(effects

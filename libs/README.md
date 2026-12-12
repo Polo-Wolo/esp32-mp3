@@ -46,3 +46,12 @@ dessiner des liaisons directes. Passifs horizontaux locaux R_H, C_H, C_H_R,
 L_H et FB_H et diode Schottky_H ; valeurs et numeros physiques dans la BOM.
 Ces ajouts sont fournis sous la meme CC BY-SA 4.0 avec exception KiCad.
 Des empreintes/modeles de la revision precedente peuvent rester dans le dossier.
+
+## Revision P2 - 12/12/2026
+
+Le symbole ESP32-S31-WROOM-1 a ete dessine a partir du brochage Espressif.
+L'empreinte provient de la bibliotheque KiCad Espressif, sous CC BY-SA 4.0
+avec la meme exception que ci-dessus. Elle conserve la zone d'exclusion de
+l'antenne. L'empreinte locale a ete integree sans lien vers le modele STEP externe.
+[Source de l'empreinte](https://github.com/espressif/kicad-libraries/blob/main/footprints/Espressif.pretty/ESP32-S31-WROOM-1.kicad_mod)
+[Licence Espressif](https://github.com/espressif/kicad-libraries/blob/main/LICENSE.md)
