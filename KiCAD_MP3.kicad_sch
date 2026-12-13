@@ -126,7 +126,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "0d7e7c1d-3119-5bee-8924-3f185ce0d1df")
-		(property "Sheetname" "04 MicroSD"
+		(property "Sheetname" "MicroSD"
 			(at 25.4 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,7 +172,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2ede99ec-a629-536e-8d43-3cfaac9423f2")
-		(property "Sheetname" "01 Controle"
+		(property "Sheetname" "Microcontroleur"
 			(at 25.4 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -204,52 +204,6 @@
 		)
 	)
 	(sheet
-		(at 284.48 109.22)
-		(size 99.06 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "765f5f8c-163d-53ba-a0ab-757ea26f31a9")
-		(property "Sheetname" "06 Regulation"
-			(at 284.48 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "sheets/06_Regulation.kicad_sch"
-			(at 284.48 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "KiCAD_MP3"
-				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 154.94 55.88)
 		(size 99.06 25.4)
 		(exclude_from_sim no)
@@ -264,7 +218,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "7d86cf91-ca01-532d-9356-0bf1d54f2320")
-		(property "Sheetname" "02 Alimentation"
+		(property "Sheetname" "Alimentation"
 			(at 154.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -310,7 +264,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8be0a134-fb58-5ab8-abd9-3d42c59d8922")
-		(property "Sheetname" "07 Interface"
+		(property "Sheetname" "Interface"
 			(at 25.4 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -336,7 +290,7 @@
 		(instances
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96"
-					(page "8")
+					(page "7")
 				)
 			)
 		)
@@ -356,7 +310,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b9e82685-bcda-5dbc-aee6-aceaf25e35b6")
-		(property "Sheetname" "03 USB"
+		(property "Sheetname" "USB"
 			(at 284.48 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -402,7 +356,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "bd177b52-b031-5a9b-930e-69e3137d49bc")
-		(property "Sheetname" "05 Audio"
+		(property "Sheetname" "Audio"
 			(at 154.94 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)

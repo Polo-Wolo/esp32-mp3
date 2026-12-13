@@ -469,7 +469,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -693,31 +693,27 @@
     ],
     [
       "2ede99ec-a629-536e-8d43-3cfaac9423f2",
-      "01 Controle"
+      "Microcontroleur"
     ],
     [
       "7d86cf91-ca01-532d-9356-0bf1d54f2320",
-      "02 Alimentation"
+      "Alimentation"
     ],
     [
       "b9e82685-bcda-5dbc-aee6-aceaf25e35b6",
-      "03 USB"
+      "USB"
     ],
     [
       "0d7e7c1d-3119-5bee-8924-3f185ce0d1df",
-      "04 MicroSD"
+      "MicroSD"
     ],
     [
       "bd177b52-b031-5a9b-930e-69e3137d49bc",
-      "05 Audio"
-    ],
-    [
-      "765f5f8c-163d-53ba-a0ab-757ea26f31a9",
-      "06 Regulation"
+      "Audio"
     ],
     [
       "8be0a134-fb58-5ab8-abd9-3d42c59d8922",
-      "07 Interface"
+      "Interface"
     ]
   ],
   "text_variables": {},
