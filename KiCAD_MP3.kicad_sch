@@ -5,11 +5,11 @@
 	(uuid "eb4f6c43-7a73-4096-8ce6-b581bbff2f96")
 	(paper "A3")
 	(title_block
-		(title "Baladeur MP3 - Bluetooth et casque")
+		(title "ESP32 MP3")
 		(date "2026-12-12")
 		(rev "P2")
 		(company "KiCAD_MP3")
-		(comment 1 "Prototype de conception - validation materielle et firmware requises")
+		(comment 1 "Prototype de conception")
 	)
 	(lib_symbols)
 	(text "BAL A - MP3 / microSD / Bluetooth A2DP Source / casque stereo\nArchitecture ESP32-S31 : schema electrique P2"
@@ -137,7 +137,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/04_MicroSD.kicad_sch"
+		(property "Sheetfile" "sheets/MicroSD.kicad_sch"
 			(at 25.4 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -172,7 +172,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2ede99ec-a629-536e-8d43-3cfaac9423f2")
-		(property "Sheetname" "Microcontroleur"
+		(property "Sheetname" "Microcontroller"
 			(at 25.4 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -183,7 +183,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/01_Controle.kicad_sch"
+		(property "Sheetfile" "sheets/Microcontroller.kicad_sch"
 			(at 25.4 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -218,7 +218,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "7d86cf91-ca01-532d-9356-0bf1d54f2320")
-		(property "Sheetname" "Alimentation"
+		(property "Sheetname" "Power_supply"
 			(at 154.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -229,7 +229,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/02_Alimentation.kicad_sch"
+		(property "Sheetfile" "sheets/Power_supply.kicad_sch"
 			(at 154.94 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -275,7 +275,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/07_Interface.kicad_sch"
+		(property "Sheetfile" "sheets/Interface.kicad_sch"
 			(at 25.4 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -321,7 +321,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/03_USB.kicad_sch"
+		(property "Sheetfile" "sheets/USB.kicad_sch"
 			(at 284.48 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -367,7 +367,7 @@
 				(justify left)
 			)
 		)
-		(property "Sheetfile" "sheets/05_Audio.kicad_sch"
+		(property "Sheetfile" "sheets/Audio.kicad_sch"
 			(at 154.94 137.16 0)
 			(hide yes)
 			(show_name no)

@@ -5,11 +5,11 @@
 	(uuid "4154662f-e917-5217-91c0-aa2d2911ed46")
 	(paper "A3")
 	(title_block
-		(title "USB / USB-C, ESD et programmation")
+		(title "USB")
 		(date "2026-12-12")
 		(rev "P2")
 		(company "KiCAD_MP3")
-		(comment 1 "Prototype de conception - non fabrique / non teste")
+		(comment 1 "Prototype de conception")
 	)
 	(lib_symbols
 		(symbol "Project:C"

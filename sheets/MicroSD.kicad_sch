@@ -5,11 +5,11 @@
 	(uuid "d2062fa3-c38c-55e2-95b7-5944ed80c896")
 	(paper "A3")
 	(title_block
-		(title "MicroSD / SDMMC 4 bits")
+		(title "MicroSD")
 		(date "2026-12-12")
 		(rev "P2")
 		(company "KiCAD_MP3")
-		(comment 1 "Prototype de conception - non fabrique / non teste")
+		(comment 1 "Prototype de conception")
 	)
 	(lib_symbols
 		(symbol "Project:C"
