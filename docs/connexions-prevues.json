@@ -1024,20 +1024,23 @@
     "on_board": true
   },
   "J5": {
-    "value": "Waveshare 18366 - ILI9341",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:Conn_01x08",
+    "value": "FH12-10S-0.5SH(55)",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:FH12-10S-0.5SH_ST7789",
     "pins": {
-      "1": "+3V3",
-      "2": "GND",
-      "3": "SPI_MOSI",
-      "4": "SPI_SCK",
+      "8": "+3V3",
+      "9": "/Interface/TFT_LEDA",
+      "10": "/Interface/TFT_LEDK",
+      "1": "GND",
+      "MP": "GND",
+      "2": "MAIN_EN",
+      "6": "SPI_MOSI",
+      "3": "SPI_SCK",
       "5": "TFT_CS_N",
-      "6": "TFT_DC",
-      "7": "MAIN_EN",
-      "8": "TFT_BL"
+      "4": "TFT_DC",
+      "7": null
     },
-    "footprint": "",
+    "footprint": "Project:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
     "on_board": true
   },
   "C36": {
@@ -1064,10 +1067,10 @@
   },
   "R43": {
     "value": "100k",
-    "sheet": "07_Interface.kicad_sch",
+    "sheet": "Interface.kicad_sch",
     "symbol": "Project:R",
     "pins": {
-      "1": "TFT_BL",
+      "1": "/Interface/TFT_BL_GATE",
       "2": "GND"
     },
     "footprint": "Project:R_0603_1608Metric",
@@ -1085,15 +1088,18 @@
     "on_board": true
   },
   "SW6": {
-    "value": "UP",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
       "1": "Net-(C59-Pad1)",
-      "2": "GND"
+      "2": "Net-(C59-Pad1)",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "UP"
   },
   "R36": {
     "value": "1k",
@@ -1107,15 +1113,18 @@
     "on_board": true
   },
   "SW7": {
-    "value": "DOWN",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
       "1": "Net-(C60-Pad1)",
-      "2": "GND"
+      "2": "Net-(C60-Pad1)",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "DOWN"
   },
   "R37": {
     "value": "10k",
@@ -1129,15 +1138,18 @@
     "on_board": true
   },
   "SW8": {
-    "value": "LEFT",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
       "1": "KEY_RIGHT",
-      "2": "GND"
+      "2": "KEY_RIGHT",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "LEFT"
   },
   "R38": {
     "value": "1k",
@@ -1151,15 +1163,18 @@
     "on_board": true
   },
   "SW9": {
-    "value": "RIGHT",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
       "1": "KEY_A",
-      "2": "GND"
+      "2": "KEY_A",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "RIGHT"
   },
   "R39": {
     "value": "10k",
@@ -1173,15 +1188,18 @@
     "on_board": true
   },
   "SW10": {
-    "value": "A",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
       "1": "KEY_B",
-      "2": "GND"
+      "2": "KEY_B",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "A"
   },
   "R40": {
     "value": "330k 1%",
@@ -1558,15 +1576,18 @@
     "on_board": true
   },
   "SW12": {
-    "value": "B",
-    "sheet": "07_Interface.kicad_sch",
-    "symbol": "Project:SW_Push",
+    "value": "TL3315NF160Q",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:TL3315NF160Q",
     "pins": {
-      "2": "GND",
-      "1": "Net-(C64-Pad1)"
+      "1": "Net-(C64-Pad1)",
+      "2": "Net-(C64-Pad1)",
+      "3": "GND",
+      "4": "GND"
     },
-    "footprint": "",
-    "on_board": true
+    "footprint": "Project:SW_ESwitch_TL3315NF160Q",
+    "on_board": true,
+    "function": "B"
   },
   "SW13": {
     "value": "VOL_P",
@@ -1588,6 +1609,40 @@
       "1": "Net-(C66-Pad1)"
     },
     "footprint": "",
+    "on_board": true
+  },
+  "Q1": {
+    "value": "AO3400A",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:AO3400A",
+    "pins": {
+      "1": "/Interface/TFT_BL_GATE",
+      "3": "/Interface/TFT_LEDK",
+      "2": "GND"
+    },
+    "footprint": "Project:SOT-23",
+    "on_board": true
+  },
+  "R67": {
+    "value": "10R 1%",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "1": "+3V3",
+      "2": "/Interface/TFT_LEDA"
+    },
+    "footprint": "Project:R_0603_1608Metric",
+    "on_board": true
+  },
+  "R68": {
+    "value": "330R",
+    "sheet": "Interface.kicad_sch",
+    "symbol": "Project:R",
+    "pins": {
+      "2": "/Interface/TFT_BL_GATE",
+      "1": "TFT_BL"
+    },
+    "footprint": "Project:R_0603_1608Metric",
     "on_board": true
   }
 }

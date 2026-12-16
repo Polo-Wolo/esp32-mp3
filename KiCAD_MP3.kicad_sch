@@ -56,7 +56,7 @@
 		)
 		(uuid "4c5211f8-3721-5be0-8784-8a2da9dcd3dd")
 	)
-	(text "Waveshare 2.4 pouces ILI9341\nCroix, A/B, volume +/-, mesure batterie"
+	(text "ST7789 2.4 pouces / FH12 10 points\nCroix, A/B, volume +/-, mesure batterie"
 		(exclude_from_sim no)
 		(at 30.48 172.72 0)
 		(effects

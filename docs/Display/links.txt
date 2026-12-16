@@ -1,1 +1,6 @@
+LCD 10P Spliced :
 https://fr.aliexpress.com/item/1005012947694483.html?spm=a2g0o.productlist.main.17.65174164iOWBkI&algo_pvid=021644db-96b4-41c0-849d-566ac5d57423&pdp_ext_f=%7B%22order%22%3A%22141%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012947694483%7C_p_origin_prod%3A#nav-specification
+
+Connector :
+FH12-10S-0.5SH(55) Farnell : 	1324540
+Commandé

@@ -1,6 +1,6 @@
 # Baladeur MP3 - revision P2
 
-Schema KiCad 10 mis a jour le 12/12/2026, 8 pages A3 : vue d'ensemble et sept feuilles
+Schema KiCad 10 mis a jour le 12/12/2026, 7 pages A3 : vue d'ensemble et six feuilles
 fonctionnelles. La revision P2 remplace les deux modules ESP32 par un
 ESP32-S31-WROOM-1-N16R16V. Le numero et l'UUID de U1 sont conserves.
 La conception reste a valider sur prototype.
@@ -15,7 +15,7 @@ La conception reste a valider sur prototype.
 | MicroSD | SDMMC slot 0 en 4 bits a 3,3 V, connexion directe au S31 via resistances serie 0R |
 | Audio | PCM5102A, filtres et couplages d'entree, PAM8908 et jack TRS stereo |
 | Regulation | TPS61085DGKR boost ~5 V, TLV62569DBVR buck 3,3 V, commande marche et retard EN |
-| Interface | Module ecran Waveshare 18366 2,4 pouces ILI9341, croix DS Lite, A/B DS, boutons volume +/-, mesure batterie |
+| Interface | Dalle ST7789 2,4 pouces 10P Spliced, connecteur Hirose FH12-10S-0.5SH(55) et commande LED par AO3400A, fleches et A/B TL3315NF160Q, boutons volume +/-, mesure batterie |
 
 Les etiquettes globales de meme nom relient les feuilles et les composants.
 Tous les elements sont de vrais symboles connectes, avec broches et numerotation.
@@ -86,13 +86,25 @@ avant I2S ou avant encodage SBC.
 - Le pont batterie 330k/220k donne 0,4 x VBAT, soit 1,68 V a 4,2 V.
   Configurer et calibrer l'ADC1 du S31.
 
-- Le connecteur ecran suit l'ordre Waveshare 1 VCC, 2 GND, 3 DIN, 4 CLK,
-  5 CS, 6 DC, 7 RST, 8 BL. BL est une commande logique du module avec
-  transistor integre. Le schema n'est pas prevu pour une dalle nue.
+- J5 est le connecteur Hirose FH12-10S-0.5SH(55), pas 0,5 mm, contacts
+  inferieurs, nappe 0,30 mm. Brochage Your Cee ST7789 10P Spliced :
+  1 GND, 2 RST, 3 SCL, 4 RS/DC, 5 CS, 6 SDA, 7 SDO, 8 VCC, 9 A, 10 K.
+  RST suit MAIN_EN ; SDO n'est pas utilise (ecriture SPI seule).
+  VCC est alimente en 3,3 V avec C36/C37. Les ancrages MP vont a GND.
+  Le retroeclairage est maintenant commande par Q1 AO3400A (1 G, 2 S, 3 D)
+  en commutation cote masse. TFT_BL est actif haut/PWM via R68=330R ;
+  R43=100k maintient la grille basse au reset. L'anode A recoit le 3,3 V
+  a travers R67=10R 1%, valeur initiale volontairement prudente. A Vf=3,0 V
+  et rail 3,305 V, le courant total calcule est environ 30 mA, pas une mesure.
+  Mesurer le courant et la luminosite avec la dalle reelle avant de modifier R67 ;
+  les limites et la dispersion Vf du retroeclairage ne sont pas specifiees dans
+  l'annonce. Verifier aussi la nappe 0,30 mm, le cote de contact, le renfort,
+  la longueur d'insertion et le sens de numerotation avant fabrication.
+  Le firmware doit utiliser un pilote ST7789 a la place du pilote ILI9341.
 
 ## Empreintes a finaliser avant PCB
 
-18 composants restent volontairement sans empreinte, clairement reperes par
+11 composants restent volontairement sans empreinte, clairement reperes par
 le champ A_finaliser ; leurs connexions electriques sont dessinees.
 
 | References | Choix a faire |
@@ -102,9 +114,8 @@ le champ A_finaliser ; leurs connexions electriques sont dessinees.
 | J2 | Connecteur batterie/sonde 3 points, ordre et polarite a verifier avec le pack |
 | J3 | Socket microSD, blindage SH a faire correspondre aux pattes reelles |
 | J4 | Jack TRS stereo : 1 gauche/TIP, 2 droite/RING, 3 masse/SLEEVE |
-| J5 | Connecteur du cable PH2.0 8 points du module ecran, orientation a confirmer |
 | SW1, SW2 | Boutons de service reset et boot, boitier a choisir |
-| SW6 a SW10, SW12 a SW14 | Contacts PCB adaptes aux membranes DS Lite / DS mesurees |
+| SW13, SW14 | Boutons volume +/-, empreintes a choisir |
 | SW11 | Interrupteur marche, mecanique a choisir |
 
 Les empreintes deja attribuees sont locales dans libs/Project.pretty, y compris
@@ -164,3 +175,31 @@ sont deplacees pres du DAC et de l'amplificateur, et le reset S3 pres de U2.
 Les symboles fonctionnels U3/U4/U5/J3/J4 sont redessines avec leurs numeros
 de broches inchanges ; cela facilite les fils directs et ne modifie pas les
 empreintes associees. Les nouveaux circuits ne comportent pas de pad central.
+
+
+## Mise a jour ecran du 16/12/2026
+
+J5 remplace le connecteur Waveshare 8 contacts. Son symbole, son empreinte et son
+modele STEP sont locaux dans libs/. Les trois composants ajoutes sont Q1, R67
+et R68. La feuille Interface conserve les boutons et la mesure batterie.
+
+References :
+- https://fr.aliexpress.com/item/1005012947694483.html#nav-description
+- https://www.hirose.com/en/product/p/CL0586-0522-3-55
+- https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf
+
+
+## Boutons fleches et A/B - 16/12/2026
+
+SW6 (UP), SW7 (DOWN), SW8 (LEFT), SW9 (RIGHT), SW10 (A) et SW12 (B)
+sont des E-Switch TL3315NF160Q : SMD, boitier 4,5 x 4,5 mm, hauteur 0,55 mm,
+force nominale 160gf, SPST-NO. Reference Mouser : 612-TL3315NF160Q. Les broches physiques 1/2 sont communes et
+rejoignent l'entree filtree ; les broches 3/4 sont communes et vont a GND.
+Les rappels 10k, resistances serie 1k, capacites 100nF et GPIO sont conserves.
+Le symbole quatre broches et l'empreinte sont locaux dans libs/.
+Le dessin de fabrication E-Switch P010337 Rev B et les dimensions de l'empreinte sont
+conserves dans docs/Buttons/. SW13/SW14 restent les commandes volume.
+
+Le TL3315NF160Q remplace le MPTSL-62K-V. Adapter la hauteur des poussoirs
+du boitier a sa hauteur de 0,55 mm. Les anciens fichiers MPTSL sont conserves
+pour historique et ne sont plus affectes aux composants du schema.

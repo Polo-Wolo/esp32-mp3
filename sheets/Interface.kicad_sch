@@ -6,12 +6,327 @@
 	(paper "A3")
 	(title_block
 		(title "Interface")
-		(date "2026-12-11")
-		(rev "P1")
+		(date "2026-12-16")
+		(rev "P2")
 		(company "KiCAD_MP3")
 		(comment 1 "Prototype de conception")
 	)
 	(lib_symbols
+		(symbol "Project:AO3400A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Project:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3400A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Project:C"
 			(pin_numbers
 				(hide yes)
@@ -499,6 +814,494 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Project:FH12-10S-0.5SH_ST7789"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "FH12-10S-0.5SH(55)"
+				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "Project:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.hirose.com/en/product/p/CL0586-0522-3-55"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "Hirose 10 contacts 0.5mm, brochage LCD ST7789 Your Cee 10P Spliced"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "FH12-10S-0.5SH_ST7789_0_1"
+				(rectangle
+					(start 0 17.78)
+					(end 13.97 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "FH12-10S-0.5SH_ST7789_1_1"
+				(pin passive line
+					(at -5.08 15.24 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 5.08)
+					(name "RS/DC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 5.08)
+					(name "CS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 5.08)
+					(name "A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 5.08)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -20.32 90)
+					(length 5.08)
+					(name "MP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project:MPTSL-62K-V"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MPTSL-62K-V"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Project:SW_Multicomp_MPTSL-62K-V"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.farnell.com/datasheets/3936468.pdf"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Multicomp Pro 6x6 SMD tactile SPST-NO, H=3.1mm, 100gf; terminals 1-2 common, 3-4 common"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW_Multicomp_MPTSL-62K-V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MPTSL-62K-V_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Project:R"
 			(pin_numbers
 				(hide yes)
@@ -803,6 +1606,217 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Project:TL3315NF160Q"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TL3315NF160Q"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "E-Switch 4.5x4.5mm SMD tactile SPST-NO, H=0.55mm, 160gf; terminals 1-2 common, 3-4 common"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW_ESwitch_TL3315NF160Q"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TL3315NF160Q_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -919,7 +1933,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RV1 : 0..2.71V ; BAT_ADC=0.4*VBAT. ADC1 a calibrer. Membranes DS / DS Lite : empreintes a mesurer, anti-rebond logiciel."
+	(text "Fleches et A/B : TL3315NF160Q, SMD, H=0.55 mm, 160gf. Contacts 1/2 communs et 3/4 communs.\nBAT_ADC = 0.4*VBAT. ADC1 a calibrer ; anti-rebond logiciel."
 		(exclude_from_sim no)
 		(at 20.32 264.16 0)
 		(effects
@@ -930,16 +1944,16 @@
 		)
 		(uuid "220ba0d5-f367-5728-9308-0f264a8514ab")
 	)
-	(text "Waveshare 18366 : SPI 2.4 pouces 240x320 ILI9341.\nBL = entree logique avec transistor sur module.\nCLK/MOSI partages avec SD ; CS distinct.\nConnecteur PH2.0 8 points, verifier son orientation."
+	(text "Ecran ST7789 2.4 pouces 240x320 : version Bare LCD 10P Spliced (0.5 mm).\nSDO (7) inutilise : ecriture SPI seule. SPI ecran distinct du SDMMC.\nA/K = LED directes : PWM TFT_BL actif haut via Q1. R67 = 10R initial, courant a mesurer.\nFH12 : nappe 0.30 mm, contacts inferieurs ; sens de la nappe et pin 1 a confirmer avant PCB."
 		(exclude_from_sim no)
-		(at 35.814 77.978 0)
+		(at 25.4 135.89 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
-		(uuid "3c01948b-ea1a-5747-b14a-02adb150e58f")
+		(uuid "2f47fc55-c169-585a-8990-53d051656db4")
 	)
 	(text "Interface / Ecran, boutons et volume"
 		(exclude_from_sim no)
@@ -959,16 +1973,16 @@
 		(uuid "01e1127f-e37c-41a9-a139-26f0de8b859c")
 	)
 	(junction
+		(at 77.47 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06cb03dc-536f-5b5f-9291-51697afc2f09")
+	)
+	(junction
 		(at 257.81 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06de1ee2-f608-4010-853e-d975ea464336")
-	)
-	(junction
-		(at 53.34 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b103065-900b-4692-8fa7-46a4111962f9")
 	)
 	(junction
 		(at 215.9 43.18)
@@ -999,12 +2013,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bec0130-d134-4661-9271-711e9d23b318")
-	)
-	(junction
-		(at 39.37 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "629cfa12-8d2c-412c-9671-0e7549011c9c")
 	)
 	(junction
 		(at 205.74 43.18)
@@ -1049,12 +2057,6 @@
 		(uuid "b013ca08-bccd-43ac-ab46-5d7da78e180a")
 	)
 	(junction
-		(at 69.85 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b921714c-c8e2-40c3-8ebb-bf86a346d261")
-	)
-	(junction
 		(at 215.9 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1078,6 +2080,10 @@
 		(color 0 0 0 0)
 		(uuid "f4cc7796-b4e0-4d53-b3b2-95f579bc992e")
 	)
+	(no_connect
+		(at 96.52 50.8)
+		(uuid "c24a728f-2a0a-53a5-a5de-1d3744cc3ba8")
+	)
 	(wire
 		(pts
 			(xy 161.29 30.48) (xy 161.29 34.29)
@@ -1087,16 +2093,6 @@
 			(type default)
 		)
 		(uuid "0362e7b6-d76d-4541-9bd5-88b2e56c361e")
-	)
-	(wire
-		(pts
-			(xy 39.37 45.72) (xy 39.37 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03e20d09-2503-4678-9e18-48e43b668408")
 	)
 	(wire
 		(pts
@@ -1137,6 +2133,26 @@
 			(type default)
 		)
 		(uuid "0929fe3b-34db-4e84-b00d-375b1924e73b")
+	)
+	(wire
+		(pts
+			(xy 66.04 45.72) (xy 96.52 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4259fb-6752-51b4-aee0-42db8d82f4df")
+	)
+	(wire
+		(pts
+			(xy 66.04 38.1) (xy 96.52 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f609727-5561-5dc0-ab5f-91577c371834")
 	)
 	(wire
 		(pts
@@ -1200,13 +2216,23 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 48.26) (xy 53.34 62.23)
+			(xy 96.52 58.42) (xy 93.98 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "27bb39fb-e332-58a3-9626-36d7a444f190")
+		(uuid "1ae01254-bfa9-5c06-a7f7-82a0eac48b77")
+	)
+	(wire
+		(pts
+			(xy 66.04 59.69) (xy 93.98 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23bba241-57f7-4574-910b-bbb9f0dc045c")
 	)
 	(wire
 		(pts
@@ -1217,6 +2243,16 @@
 			(type default)
 		)
 		(uuid "28a47c4b-9509-417b-aa1b-06d38e2598fc")
+	)
+	(wire
+		(pts
+			(xy 66.04 40.64) (xy 96.52 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a440af0-230f-54d1-8b68-197fdf79a25d")
 	)
 	(wire
 		(pts
@@ -1270,16 +2306,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 38.1) (xy 81.28 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "373beab1-d90b-5b11-bd16-33536ce047ac")
-	)
-	(wire
-		(pts
 			(xy 302.26 43.18) (xy 302.26 44.45)
 		)
 		(stroke
@@ -1300,13 +2326,23 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 50.8) (xy 69.85 53.34)
+			(xy 77.47 81.28) (xy 82.55 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a09d937-5330-5fb4-9638-e2979f2eb1b7")
+		(uuid "37c7a219-0b84-5e30-9acc-27fa6f789f7d")
+	)
+	(wire
+		(pts
+			(xy 50.8 78.74) (xy 50.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b3b9c95-4e2f-5d91-9019-c7366dbe38cc")
 	)
 	(wire
 		(pts
@@ -1320,6 +2356,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 64.77) (xy 50.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41177b06-d17a-4aca-b0df-8ea0f89e14b4")
+	)
+	(wire
+		(pts
 			(xy 257.81 80.01) (xy 257.81 81.28)
 		)
 		(stroke
@@ -1327,16 +2373,6 @@
 			(type default)
 		)
 		(uuid "4416aa2e-cecd-4f97-bd57-7eac629a30fc")
-	)
-	(wire
-		(pts
-			(xy 39.37 33.02) (xy 53.34 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45839fa2-4425-46f6-b068-43819a70e9ca")
 	)
 	(wire
 		(pts
@@ -1370,6 +2406,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 90.17) (xy 77.47 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b1698ee-3aff-567d-94b1-31f14b5b2b6b")
+	)
+	(wire
+		(pts
 			(xy 257.81 43.18) (xy 257.81 44.45)
 		)
 		(stroke
@@ -1390,13 +2436,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 33.02) (xy 53.34 40.64)
+			(xy 96.52 35.56) (xy 66.04 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5268ec42-2e4b-404f-aef7-308d7c0b437f")
+		(uuid "504e429a-6b71-594c-862a-1d928893e38c")
 	)
 	(wire
 		(pts
@@ -1407,16 +2453,6 @@
 			(type default)
 		)
 		(uuid "54f94a3e-eb4e-44d5-955d-a05b70e6d013")
-	)
-	(wire
-		(pts
-			(xy 66.04 50.8) (xy 81.28 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56894b01-c0c4-4b52-8b95-62a7b5343e9f")
 	)
 	(wire
 		(pts
@@ -1470,16 +2506,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 60.96) (xy 69.85 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62cd97a4-d31d-5259-89d9-cf0b39afd05c")
-	)
-	(wire
-		(pts
 			(xy 177.8 54.61) (xy 177.8 53.34)
 		)
 		(stroke
@@ -1510,16 +2536,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 33.02) (xy 39.37 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "650852b4-1599-4f12-9036-3d6e2be1a1f8")
-	)
-	(wire
-		(pts
 			(xy 215.9 88.9) (xy 215.9 91.44)
 		)
 		(stroke
@@ -1527,6 +2543,36 @@
 			(type default)
 		)
 		(uuid "67d45e03-cd43-4564-8083-585040e5ea77")
+	)
+	(wire
+		(pts
+			(xy 38.1 64.77) (xy 38.1 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68f1bba8-4bc0-4398-b127-9657100ab281")
+	)
+	(wire
+		(pts
+			(xy 93.98 58.42) (xy 93.98 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6933cc85-b2ab-5d41-99df-8727d6a1d48f")
+	)
+	(wire
+		(pts
+			(xy 109.22 71.12) (xy 109.22 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69aa86a6-5a03-537a-a37d-565561f0ea3d")
 	)
 	(wire
 		(pts
@@ -1567,6 +2613,16 @@
 			(type default)
 		)
 		(uuid "74dbee33-0ad0-4f71-b2e1-aa0e7981c42a")
+	)
+	(wire
+		(pts
+			(xy 66.04 53.34) (xy 96.52 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76b1553f-9643-4748-ad81-bc637c28af6d")
 	)
 	(wire
 		(pts
@@ -1620,23 +2676,13 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 35.56) (xy 81.28 35.56)
+			(xy 90.17 86.36) (xy 90.17 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "860d6001-3f2c-46a3-a299-d08886556d5d")
-	)
-	(wire
-		(pts
-			(xy 66.04 45.72) (xy 81.28 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "887a31e0-678e-53cd-aef7-7ea3617db903")
+		(uuid "88105cc3-f3e1-5487-88f2-4aacc709d42b")
 	)
 	(wire
 		(pts
@@ -1647,6 +2693,16 @@
 			(type default)
 		)
 		(uuid "8ad5b70b-e213-4c92-be35-e43bf0e27b92")
+	)
+	(wire
+		(pts
+			(xy 90.17 71.12) (xy 91.44 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b58a7a0-f865-48d2-9cfe-07eb66f82e81")
 	)
 	(wire
 		(pts
@@ -1667,6 +2723,26 @@
 			(type default)
 		)
 		(uuid "8f1d8167-53bf-4f96-926b-a13a69903d24")
+	)
+	(wire
+		(pts
+			(xy 77.47 55.88) (xy 96.52 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9120ff58-fa78-5857-b946-56a4640ee11b")
+	)
+	(wire
+		(pts
+			(xy 90.17 76.2) (xy 90.17 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93437823-aae2-46a6-8b76-804c605a51a8")
 	)
 	(wire
 		(pts
@@ -1730,16 +2806,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 33.02) (xy 81.28 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab5e7722-f1d8-4bd5-9703-c71ef4c95c96")
-	)
-	(wire
-		(pts
 			(xy 205.74 80.01) (xy 205.74 78.74)
 		)
 		(stroke
@@ -1757,6 +2823,16 @@
 			(type default)
 		)
 		(uuid "b0aa37ec-f913-4548-a0fc-ab543d6615e5")
+	)
+	(wire
+		(pts
+			(xy 66.04 55.88) (xy 69.85 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0aff74e-32f6-4b93-8cdb-e9e87d66bac6")
 	)
 	(wire
 		(pts
@@ -1787,26 +2863,6 @@
 			(type default)
 		)
 		(uuid "b2568940-0c6f-4e1b-a0a2-93cf2bff1f43")
-	)
-	(wire
-		(pts
-			(xy 78.74 35.56) (xy 78.74 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4080ed6-f58b-4474-94a2-cfb913391e98")
-	)
-	(wire
-		(pts
-			(xy 66.04 40.64) (xy 81.28 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b652a9b9-1682-5eb8-b0a2-b98d4808956b")
 	)
 	(wire
 		(pts
@@ -1870,13 +2926,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 48.26) (xy 81.28 48.26)
+			(xy 38.1 78.74) (xy 38.1 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7f5234f-0f53-5c7f-ac15-f901558fc0a7")
+		(uuid "d9fd3f1f-cbeb-563e-a20a-9fa9a05c6278")
 	)
 	(wire
 		(pts
@@ -1910,16 +2966,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 43.18) (xy 81.28 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e75eb867-491d-52b0-9fbd-acb531297e3b")
-	)
-	(wire
-		(pts
 			(xy 161.29 43.18) (xy 161.29 41.91)
 		)
 		(stroke
@@ -1937,6 +2983,16 @@
 			(type default)
 		)
 		(uuid "e8614998-1dfa-447b-82ce-e6f2b0088467")
+	)
+	(wire
+		(pts
+			(xy 77.47 81.28) (xy 77.47 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8b01895-957f-5ce4-ad8a-ed344657d318")
 	)
 	(wire
 		(pts
@@ -1960,6 +3016,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 48.26) (xy 96.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9ba534f-5709-5cb1-b1b9-0d98c7a59ac7")
+	)
+	(wire
+		(pts
 			(xy 156.21 80.01) (xy 161.29 80.01)
 		)
 		(stroke
@@ -1967,6 +3033,16 @@
 			(type default)
 		)
 		(uuid "ea89aae4-1107-44a7-88a5-c44351039cb7")
+	)
+	(wire
+		(pts
+			(xy 64.77 81.28) (xy 67.31 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac2c63b-e15a-5585-8f78-c88c12ac752a")
 	)
 	(wire
 		(pts
@@ -2010,6 +3086,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 81.28) (xy 77.47 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f43fd48c-caaa-55be-bb3a-95e0d4a8618c")
+	)
+	(wire
+		(pts
 			(xy 170.18 80.01) (xy 171.45 80.01)
 		)
 		(stroke
@@ -2030,13 +3116,13 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 53.34) (xy 39.37 62.23)
+			(xy 66.04 43.18) (xy 96.52 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd3463a8-2d33-41fb-bb87-d9b6eaca63d7")
+		(uuid "f8813ebd-917e-5e43-80c9-0bd9e5ec0f34")
 	)
 	(global_label "KEY_UP"
 		(shape bidirectional)
@@ -2050,6 +3136,28 @@
 		(uuid "049b9714-cf70-4cbe-8102-7a00c4ed2e09")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 156.21 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 38.1 64.77 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "059916b9-e4c4-5f93-bfbf-9d22d75e81d0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2082,6 +3190,28 @@
 			)
 		)
 	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 50.8 64.77 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "11e6aae8-80df-4346-bd9c-1f8761a3fc23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
 	(global_label "KEY_VOL_M"
 		(shape bidirectional)
 		(at 287.02 80.01 180)
@@ -2094,6 +3224,28 @@
 		(uuid "1342352d-271b-44a5-b6a5-c52f58f85529")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 287.02 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "TFT_DC"
+		(shape bidirectional)
+		(at 66.04 43.18 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "176a02a8-9dd4-54f7-b49e-46e80d9a43fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2126,18 +3278,18 @@
 			)
 		)
 	)
-	(global_label "TFT_BL"
+	(global_label "TFT_LEDK"
 		(shape bidirectional)
-		(at 66.04 50.8 180)
+		(at 66.04 59.69 180)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "1fe4149f-4fbc-5906-9e35-9f968e2e75ba")
+		(uuid "225374a3-dcfd-4208-9883-ba5652f5efcc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 50.8 0)
+			(at 66.04 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2148,18 +3300,18 @@
 			)
 		)
 	)
-	(global_label "SPI_MOSI"
+	(global_label "+3V3"
 		(shape bidirectional)
-		(at 66.04 38.1 180)
+		(at 66.04 53.34 180)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "2cd5b1e4-37a0-5106-9580-ed7427e3dbad")
+		(uuid "25fb1ae0-e880-4521-8beb-9e3adc2aba20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 38.1 0)
+			(at 66.04 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2324,18 +3476,18 @@
 			)
 		)
 	)
-	(global_label "+3V3"
+	(global_label "MAIN_EN"
 		(shape bidirectional)
-		(at 36.83 33.02 180)
+		(at 66.04 38.1 180)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "78a4a413-7a04-503d-a663-92d058e533b6")
+		(uuid "7193ce87-5b3a-5a9a-a766-ac282cb28c30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 33.02 0)
+			(at 66.04 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,6 +3520,28 @@
 			)
 		)
 	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 66.04 55.88 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8585bc21-f4c7-4937-a25c-02f50fe17776")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
 	(global_label "VBAT"
 		(shape bidirectional)
 		(at 96.52 158.75 90)
@@ -2390,18 +3564,18 @@
 			)
 		)
 	)
-	(global_label "MAIN_EN"
+	(global_label "TFT_LEDK"
 		(shape bidirectional)
-		(at 66.04 48.26 180)
+		(at 91.44 71.12 0)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "97d4a69b-4619-5d8f-9600-56d0fc46d7e2")
+		(uuid "980e7161-a8ad-40ea-8e97-70d5100bed62")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 48.26 0)
+			(at 91.44 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2412,18 +3586,18 @@
 			)
 		)
 	)
-	(global_label "TFT_DC"
+	(global_label "TFT_BL"
 		(shape bidirectional)
-		(at 66.04 45.72 180)
+		(at 64.77 81.28 180)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "a4420213-a78b-5367-bde9-2e92888affc6")
+		(uuid "a00e34ad-b521-5065-a30a-01f4b65406a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 45.72 0)
+			(at 64.77 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2500,6 +3674,72 @@
 			)
 		)
 	)
+	(global_label "SPI_SCK"
+		(shape bidirectional)
+		(at 66.04 40.64 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c114297f-4d3f-55c7-aced-02a0c63c2681")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "TFT_CS_N"
+		(shape bidirectional)
+		(at 66.04 45.72 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c3e67d59-02aa-5035-95e4-b0e58134c213")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "SPI_MOSI"
+		(shape bidirectional)
+		(at 66.04 48.26 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d29c94e3-1ef0-5028-ac59-2ca8ae1bf56c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
 	(global_label "BAT_ADC"
 		(shape bidirectional)
 		(at 107.95 168.91 0)
@@ -2534,50 +3774,6 @@
 		(uuid "d929beb9-1c75-4407-96a5-63e81dda263a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 205.74 30.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
-	(global_label "SPI_SCK"
-		(shape bidirectional)
-		(at 66.04 40.64 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f3090b04-6cf0-5e93-8c72-851fc5091d18")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
-	(global_label "TFT_CS_N"
-		(shape bidirectional)
-		(at 66.04 43.18 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f4d015f1-7fdc-5fc4-8ee4-a64503e82c62")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3059,6 +4255,83 @@
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
 					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33f564f8-1ac3-5228-9194-b938a7551a16")
+		(property "Reference" "#PWR0110"
+			(at 95.25 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26fbd9a7-ee0a-5a57-94a0-28245115d8b8")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -3854,62 +5127,61 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 39.37 62.23 0)
+		(at 38.1 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "689c2aad-a9d3-4e03-934b-8fff3c6f878f")
 		(property "Reference" "#PWR097"
-			(at 39.37 68.58 0)
+			(at 43.18 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "GND"
-			(at 39.37 67.31 0)
+			(at 38.1 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 62.23 0)
+			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 62.23 0)
+			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 62.23 0)
-			(hide yes)
+		(property "Description" ""
+			(at 38.1 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3919,7 +5191,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d36c15fc-3131-4167-ba64-9a6bb73050e1")
+			(uuid "e081ec14-9cc5-5640-a2de-3e0147fc944c")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -4012,62 +5284,61 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 53.34 62.23 0)
+		(at 50.8 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6adf7372-cdc0-4aa4-bc15-620efad785e9")
 		(property "Reference" "#PWR096"
-			(at 53.34 68.58 0)
+			(at 55.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 67.31 0)
+			(at 50.8 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 62.23 0)
+			(at 50.8 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 62.23 0)
+			(at 50.8 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 62.23 0)
-			(hide yes)
+		(property "Description" ""
+			(at 50.8 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4077,7 +5348,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "211480a9-bf9c-48d3-8899-8e6c6b2e9aa4")
+			(uuid "9957dd7e-e2b8-5969-a442-c0f41f6c4f99")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -4089,7 +5360,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 222.25 85.09 270)
 		(unit 1)
 		(body_style 1)
@@ -4110,7 +5381,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RIGHT"
+		(property "Value" "TL3315NF160Q"
+			(at 227.584 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 222.25 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 222.25 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 222.25 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "RIGHT"
 			(at 227.584 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,8 +5436,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 222.25 85.09 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4132,8 +5447,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 222.25 85.09 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,18 +5458,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 222.25 85.09 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 222.25 85.09 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,10 +5481,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "62c5c318-c7e9-46fc-9bad-df8a53e3ffaf")
+			(uuid "beed2a6f-c984-50de-96e8-7f0ab1c3a015")
 		)
 		(pin "2"
-			(uuid "ac920d13-ca52-473a-9be1-38b0eac2c615")
+			(uuid "74c807b4-c887-5ec8-9f9d-3c02c30113b2")
+		)
+		(pin "3"
+			(uuid "58ca2846-f8f9-5ce6-a1d3-d55fd02cb72f")
+		)
+		(pin "4"
+			(uuid "ddd4cb82-5af7-5d97-813a-4e0755cf5680")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -4429,8 +5751,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:Conn_01x08")
-		(at 86.36 40.64 0)
+		(lib_id "Project:FH12-10S-0.5SH_ST7789")
+		(at 101.6 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4440,7 +5762,7 @@
 		(dnp no)
 		(uuid "882cd04a-04eb-5c30-98bb-680239a9755d")
 		(property "Reference" "J5"
-			(at 90.17 41.656 0)
+			(at 105.41 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4450,8 +5772,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Waveshare 18366 - ILI9341"
-			(at 90.17 43.942 0)
+		(property "Value" "FH12-10S-0.5SH(55)"
+			(at 105.41 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4461,8 +5783,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 86.36 40.64 0)
+		(property "Footprint" "Project:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal"
+			(at 101.6 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4472,8 +5794,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 86.36 40.64 0)
+		(property "Datasheet" "https://www.hirose.com/en/product/p/CL0586-0522-3-55"
+			(at 101.6 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4484,7 +5806,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 86.36 40.64 0)
+			(at 101.6 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4493,8 +5815,52 @@
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 86.36 40.64 0)
+		(property "Manufacturer" "Hirose"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "FH12-10S-0.5SH(55)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Farnell" "1324540"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Display" "Your Cee ST7789 2.4 inch 10P Spliced"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Validation_mecanique" "Confirmer nappe 0.30mm, contacts inferieurs et orientation pin 1 avant PCB"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4505,28 +5871,37 @@
 			)
 		)
 		(pin "1"
-			(uuid "6a4f834e-7d0f-5602-b7fb-436dc66fc986")
+			(uuid "c51f46d0-b120-587c-a055-742ff4d33656")
 		)
 		(pin "2"
-			(uuid "c8bbd425-3bde-5c82-860d-c31e8fbf2893")
+			(uuid "65f53c98-b17e-5988-865b-63ce0fdb05b5")
 		)
 		(pin "3"
-			(uuid "554b4bf7-c755-5795-bd75-036903912e6d")
+			(uuid "0c9abdc5-1cc8-553f-a937-63c32619cd82")
 		)
 		(pin "4"
-			(uuid "e0cf6f7d-8344-5617-956e-15171a9e7cba")
+			(uuid "b53dccff-aa5c-553e-8fe3-bdce75105180")
 		)
 		(pin "5"
-			(uuid "f331f71d-2d46-5b74-8223-3eeacb7983c3")
+			(uuid "8ce71c3e-a389-5552-88d4-7f91c9dea501")
 		)
 		(pin "6"
-			(uuid "c9744c2a-99eb-5f83-8611-b41add4f5e94")
+			(uuid "44429b8a-e3ef-52b5-ae01-05b71ace3986")
 		)
 		(pin "7"
-			(uuid "c44fbccf-b466-5937-9aec-9796a160e230")
+			(uuid "fcbe5abc-2052-5b02-ab2f-819f5159e186")
 		)
 		(pin "8"
-			(uuid "c3dc5306-a23a-5489-b469-d1b66c648f53")
+			(uuid "1b84135a-8762-5767-9842-962094a6be35")
+		)
+		(pin "9"
+			(uuid "61c61ca4-dd64-5d5b-86d4-660501bf685f")
+		)
+		(pin "10"
+			(uuid "2057b35d-2216-5ca5-8bdb-28b0f67d57c6")
+		)
+		(pin "MP"
+			(uuid "5383b963-222e-5faa-b57b-b77a41ad6620")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -4619,7 +5994,7 @@
 	)
 	(symbol
 		(lib_id "Project:C")
-		(at 53.34 44.45 180)
+		(at 50.8 74.93 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4629,7 +6004,7 @@
 		(dnp no)
 		(uuid "9343c296-8204-512c-9ffb-5f7732e3fb03")
 		(property "Reference" "C36"
-			(at 49.53 45.72 0)
+			(at 49.53 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4640,7 +6015,7 @@
 			)
 		)
 		(property "Value" "2.2uF 10V"
-			(at 49.53 43.18 0)
+			(at 49.53 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4651,7 +6026,7 @@
 			)
 		)
 		(property "Footprint" "Project:C_0805_2012Metric"
-			(at 53.34 44.45 0)
+			(at 50.8 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4662,7 +6037,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 44.45 0)
+			(at 50.8 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4673,7 +6048,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.34 44.45 0)
+			(at 50.8 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4683,10 +6058,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e24436c5-3cb0-5f93-afd8-7801e60e55d9")
+			(uuid "c0e7f6ee-10a1-5190-9c51-1c0f25da4dbf")
 		)
 		(pin "2"
-			(uuid "8daaf94f-77c0-5e7f-8004-905fc80a9454")
+			(uuid "ba36af22-fed9-516b-880c-091e3154aeec")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -4934,7 +6309,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 264.16 48.26 270)
 		(unit 1)
 		(body_style 1)
@@ -4955,7 +6330,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "A"
+		(property "Value" "TL3315NF160Q"
+			(at 269.494 50.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 264.16 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 264.16 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 264.16 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "A"
 			(at 269.494 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,8 +6385,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 264.16 48.26 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4977,8 +6396,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 264.16 48.26 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,18 +6407,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 264.16 48.26 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 264.16 48.26 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,10 +6430,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "93a8f483-9383-472e-bbc2-f031255e1563")
+			(uuid "9c1a6b8a-c309-5c7f-8ea1-424f090ea45a")
 		)
 		(pin "2"
-			(uuid "c5cc0a13-b7a0-4370-91bb-896c25b3b408")
+			(uuid "7fc8f6c2-f561-51c2-b885-e112413ab3e1")
+		)
+		(pin "3"
+			(uuid "2c1e45b0-e213-535d-8ead-3ca1b83fcedd")
+		)
+		(pin "4"
+			(uuid "04365d0c-33f1-5d62-a18a-a79630cef3fd")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -5344,7 +6770,7 @@
 	)
 	(symbol
 		(lib_id "Project:R")
-		(at 69.85 57.15 0)
+		(at 77.47 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5354,7 +6780,7 @@
 		(dnp no)
 		(uuid "a75374d0-5ad0-54eb-aca3-d921dac43d9d")
 		(property "Reference" "R43"
-			(at 73.66 55.88 0)
+			(at 81.28 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5365,7 +6791,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 73.66 58.42 0)
+			(at 81.28 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5376,7 +6802,7 @@
 			)
 		)
 		(property "Footprint" "Project:R_0603_1608Metric"
-			(at 69.85 57.15 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5387,7 +6813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 57.15 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5398,7 +6824,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 57.15 0)
+			(at 77.47 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5408,10 +6834,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f45cea3-88a4-539a-bc33-b954ceab62d5")
+			(uuid "5c3ab16e-5445-56b6-9ecd-2f5286fbacfe")
 		)
 		(pin "2"
-			(uuid "57f15deb-7be6-5fb9-a43a-bc42b51e589c")
+			(uuid "3d8a665d-b10e-5b83-9773-f2caf8b71625")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -5662,7 +7088,7 @@
 	)
 	(symbol
 		(lib_id "Project:C")
-		(at 39.37 49.53 0)
+		(at 38.1 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5672,29 +7098,29 @@
 		(dnp no)
 		(uuid "aaa8c237-be52-505c-ab45-387e9a60d4c3")
 		(property "Reference" "C37"
-			(at 43.18 48.26 0)
+			(at 36.83 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF 10V"
-			(at 43.18 50.8 0)
+			(at 36.83 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Project:C_0603_1608Metric"
-			(at 39.37 49.53 0)
+			(at 38.1 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5705,7 +7131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 49.53 0)
+			(at 38.1 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5716,7 +7142,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 49.53 0)
+			(at 38.1 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5726,10 +7152,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "49de7f88-037c-58ad-88e1-208af5cebad2")
+			(uuid "53657673-5329-5f17-a465-f16f374d8ed3")
 		)
 		(pin "2"
-			(uuid "4511126b-4fc6-5c1b-a158-c191fc231c70")
+			(uuid "6bb269a7-3d0e-532d-843c-c18054c7bc46")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -5819,6 +7245,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 66.04 35.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af2be820-1d45-5618-b9ca-f7ab79edb092")
+		(property "Reference" "#PWR0109"
+			(at 63.5 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.706 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "717942c3-b8ec-5f1c-afaa-da30e83cf4b1")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Project:R")
 		(at 297.18 43.18 90)
 		(unit 1)
@@ -5899,7 +7402,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 177.8 48.26 270)
 		(unit 1)
 		(body_style 1)
@@ -5920,7 +7423,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UP"
+		(property "Value" "TL3315NF160Q"
+			(at 183.134 50.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 177.8 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 177.8 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 177.8 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "UP"
 			(at 183.134 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5931,8 +7478,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 177.8 48.26 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5942,8 +7489,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 177.8 48.26 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5953,18 +7500,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 177.8 48.26 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 177.8 48.26 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5975,15 +7523,99 @@
 			)
 		)
 		(pin "1"
-			(uuid "38ed6d0e-55fd-4780-aa95-c1793c81169b")
+			(uuid "eca3c322-0668-5a6c-b36b-4788b9ba3e9b")
 		)
 		(pin "2"
-			(uuid "fab1de20-7a8b-4cec-a4df-d518fee1ab30")
+			(uuid "9485c3c5-1cb5-50ed-aa0f-a6ed5a372da9")
+		)
+		(pin "3"
+			(uuid "77803cd4-8004-5c0f-9cd0-aefd4fd89a1c")
+		)
+		(pin "4"
+			(uuid "204cef6e-9c8d-5371-a867-364f4609ce6c")
 		)
 		(instances
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
 					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Project:R")
+		(at 71.12 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b445b84c-6591-5e9d-b96c-4608963c0b82")
+		(property "Reference" "R68"
+			(at 71.12 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 71.12 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Project:R_0603_1608Metric"
+			(at 71.12 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa9a6dbe-4d16-5155-8207-91334adcf0fc")
+		)
+		(pin "2"
+			(uuid "1e435d5a-9a67-586b-8fe2-1313046ea98f")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -6148,7 +7780,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 264.16 85.09 270)
 		(unit 1)
 		(body_style 1)
@@ -6169,7 +7801,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B"
+		(property "Value" "TL3315NF160Q"
+			(at 269.494 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 264.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 264.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 264.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "B"
 			(at 269.494 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6180,8 +7856,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 264.16 85.09 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,8 +7867,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 264.16 85.09 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6202,18 +7878,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 264.16 85.09 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 264.16 85.09 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6224,10 +7901,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "538653b7-c8d2-4875-b70c-02ad0d1ce909")
+			(uuid "2d16c18a-dcb9-54c2-ab14-1a7b222cef6f")
 		)
 		(pin "2"
-			(uuid "2bec2ae7-ad54-4e79-9737-251215d48d9a")
+			(uuid "6429636a-f595-55e4-8e74-fd2707bc442a")
+		)
+		(pin "3"
+			(uuid "bc9df6f2-aa17-58c6-a962-83ee576a2bde")
+		)
+		(pin "4"
+			(uuid "ecdece50-1002-5d86-b573-725c0991f707")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -6490,6 +8173,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Project:AO3400A")
+		(at 87.63 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4cf373f-c2cf-5761-986f-297cd4932e99")
+		(property "Reference" "Q1"
+			(at 93.98 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 93.98 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SOT-23"
+			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf"
+			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faa6151c-8910-5415-8420-b42962ba214e")
+		)
+		(pin "2"
+			(uuid "29718c28-ff9e-58df-81eb-e70603236932")
+		)
+		(pin "3"
+			(uuid "8b0fce87-def4-5e23-b113-05fed685f478")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Project:R")
 		(at 96.52 163.83 0)
 		(unit 1)
@@ -6571,62 +8337,61 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 62.23 0)
+		(at 77.47 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d8e9d48c-6e8a-483b-89e7-61792b28b016")
 		(property "Reference" "#PWR094"
-			(at 69.85 68.58 0)
+			(at 82.55 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 67.31 0)
+			(at 77.47 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 62.23 0)
+			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 62.23 0)
+			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 62.23 0)
-			(hide yes)
+		(property "Description" ""
+			(at 77.47 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6636,7 +8401,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c488e749-8c4f-4a98-9b75-86d411ea7f38")
+			(uuid "9e3b5dd9-778b-596c-885a-57524a1cd0f9")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -6648,7 +8413,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 177.8 85.09 270)
 		(unit 1)
 		(body_style 1)
@@ -6669,7 +8434,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LEFT"
+		(property "Value" "TL3315NF160Q"
+			(at 183.134 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 177.8 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 177.8 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 177.8 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "LEFT"
 			(at 183.134 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,8 +8489,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 177.8 85.09 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6691,8 +8500,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 177.8 85.09 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6702,18 +8511,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 177.8 85.09 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 177.8 85.09 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6724,10 +8534,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "dbb95233-8807-4964-bec7-fb0907b5e689")
+			(uuid "bd8a9d88-ef53-5a2b-a5df-90717054640d")
 		)
 		(pin "2"
-			(uuid "9a1695b2-4731-45b8-b1a6-e090c9da41c2")
+			(uuid "990e9ae5-a713-56ae-b312-440f978f4e1b")
+		)
+		(pin "3"
+			(uuid "1c96f818-f6db-5433-93f5-cb94d7e22774")
+		)
+		(pin "4"
+			(uuid "725fab04-fef0-542b-9442-9983fd1a4767")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -7057,7 +8873,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:SW_Push")
+		(lib_id "Project:TL3315NF160Q")
 		(at 222.25 48.26 270)
 		(unit 1)
 		(body_style 1)
@@ -7078,7 +8894,51 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DOWN"
+		(property "Value" "TL3315NF160Q"
+			(at 227.584 50.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:SW_ESwitch_TL3315NF160Q"
+			(at 222.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/TL3315NF160Q.pdf"
+			(at 222.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Tactile SMD 4.5x4.5mm, hauteur 0.55mm, force 160gf, SPST-NO"
+			(at 222.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fonction" "DOWN"
 			(at 227.584 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7089,8 +8949,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 222.25 48.26 0)
+		(property "Manufacturer" "E-Switch"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7100,8 +8960,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 222.25 48.26 0)
+		(property "MPN" "TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,18 +8971,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 222.25 48.26 0)
+		(property "Contact_pairs" "1-2 communs ; 3-4 communs ; fermeture entre les deux groupes"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "A_finaliser" "Empreinte mecanique a definir"
-			(at 222.25 48.26 0)
+		(property "Mouser" "612-TL3315NF160Q"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,10 +8994,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "247a14f0-a5f2-4c49-8da3-3fafc92cc469")
+			(uuid "21a17199-7767-5d2e-a570-daadc7a78271")
 		)
 		(pin "2"
-			(uuid "ecacb9e5-6e0e-4b5c-a242-a42a443060be")
+			(uuid "dc3bdc5c-78bc-528f-835d-e53f041fe290")
+		)
+		(pin "3"
+			(uuid "05f90307-7645-5b98-a323-d645525dbfba")
+		)
+		(pin "4"
+			(uuid "f730efd6-c1e0-5a0b-bc1a-baa1f1f0f13b")
 		)
 		(instances
 			(project "KiCAD_MP3"
@@ -7222,6 +9089,95 @@
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Project:R")
+		(at 73.66 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3291402-b089-4542-bf32-9316a650ad78")
+		(property "Reference" "R67"
+			(at 71.374 58.166 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10R 1%"
+			(at 78.486 58.166 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Project:R_0603_1608Metric"
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "A_valider" "Valeur initiale prudente ; mesurer courant et luminosite avec la dalle reelle"
+			(at -6.35 -33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71d506ee-7ad1-413c-a242-db9e7f6df2ab")
+		)
+		(pin "2"
+			(uuid "384be78c-592e-4c0a-980d-8994b843894c")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/8be0a134-fb58-5ab8-abd9-3d42c59d8922"
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -7465,62 +9421,61 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 62.23 0)
+		(at 109.22 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fee53fad-c412-44b2-a61f-b554e5491211")
 		(property "Reference" "#PWR095"
-			(at 78.74 68.58 0)
+			(at 114.3 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 67.31 0)
+			(at 109.22 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 62.23 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 62.23 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 62.23 0)
-			(hide yes)
+		(property "Description" ""
+			(at 109.22 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7530,7 +9485,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a861d42a-3136-4f99-9370-96b844337777")
+			(uuid "d03d6b69-af0d-5211-8055-1464ae135459")
 		)
 		(instances
 			(project "KiCAD_MP3"
