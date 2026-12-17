@@ -6301,4 +6301,219 @@
     (effects
       (font
         (size 1 1)))))
+
+(symbol "GCT_FFC2B35-14-T_ST7789P3"
+  (pin_names
+    (offset 1.016))
+  (in_bom yes)
+  (on_board yes)
+  (property "Reference" "J"
+    (at 0 27.94 0)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Value" "FFC2B35-14-T"
+    (at 0 25.4 0)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Footprint" "Project:GCT_FFC2B35-14-T_1x14-1MP_P0.50mm_Horizontal"
+    (at 0 0 0)
+    (hide yes)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Datasheet" "https://gct.co/download?name=FFC2B35.pdf&type=PDFDrawing"
+    (at 0 0 0)
+    (hide yes)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Description" "GCT 14-contact FFC 0.5mm bottom contact, FPC 0.30mm; pin assignment for JIE XIN 2-inch ST7789P3 14P"
+    (at 0 0 0)
+    (hide yes)
+    (effects
+      (font
+        (size 1 1))))
+  (property "ki_fp_filters" "GCT_FFC2B35-14-T_1x14-1MP_P0.50mm_Horizontal"
+    (at 0 0 0)
+    (hide yes)
+    (effects
+      (font
+        (size 1 1))))
+  (symbol "GCT_FFC2B35-14-T_ST7789P3_0_1"
+    (rectangle
+      (start 0 22.86)
+      (end 20.32 -22.86)
+      (stroke
+        (width 0.254)
+        (type default))
+      (fill
+        (type background))))
+  (symbol "GCT_FFC2B35-14-T_ST7789P3_1_1"
+    (pin passive line
+      (at -5.08 17.78 0)
+      (length 5.08)
+      (name "RESET"
+        (effects
+          (font
+            (size 1 1))))
+      (number "6"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 15.24 0)
+      (length 5.08)
+      (name "DC"
+        (effects
+          (font
+            (size 1 1))))
+      (number "7"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 12.7 0)
+      (length 5.08)
+      (name "SDA"
+        (effects
+          (font
+            (size 1 1))))
+      (number "8"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 10.16 0)
+      (length 5.08)
+      (name "SCL"
+        (effects
+          (font
+            (size 1 1))))
+      (number "9"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 7.62 0)
+      (length 5.08)
+      (name "CS"
+        (effects
+          (font
+            (size 1 1))))
+      (number "12"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 0 0)
+      (length 5.08)
+      (name "VCC"
+        (effects
+          (font
+            (size 1 1))))
+      (number "10"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at -5.08 -5.08 0)
+      (length 5.08)
+      (name "IOVCC"
+        (effects
+          (font
+            (size 1 1))))
+      (number "11"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 25.4 17.78 180)
+      (length 5.08)
+      (name "LEDA"
+        (effects
+          (font
+            (size 1 1))))
+      (number "4"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 25.4 10.16 180)
+      (length 5.08)
+      (name "LEDK"
+        (effects
+          (font
+            (size 1 1))))
+      (number "3"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 25.4 0 180)
+      (length 5.08)
+      (name "NC"
+        (effects
+          (font
+            (size 1 1))))
+      (number "1"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 25.4 -5.08 180)
+      (length 5.08)
+      (name "NC"
+        (effects
+          (font
+            (size 1 1))))
+      (number "14"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 5.08 -27.94 90)
+      (length 5.08)
+      (name "GND"
+        (effects
+          (font
+            (size 1 1))))
+      (number "2"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 10.16 -27.94 90)
+      (length 5.08)
+      (name "GND"
+        (effects
+          (font
+            (size 1 1))))
+      (number "5"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 15.24 -27.94 90)
+      (length 5.08)
+      (name "GND"
+        (effects
+          (font
+            (size 1 1))))
+      (number "13"
+        (effects
+          (font
+            (size 1 1)))))
+    (pin passive line
+      (at 17.78 -27.94 90)
+      (length 5.08)
+      (name "MP"
+        (effects
+          (font
+            (size 1 1))))
+      (number "MP"
+        (effects
+          (font
+            (size 1 1)))))))
 )

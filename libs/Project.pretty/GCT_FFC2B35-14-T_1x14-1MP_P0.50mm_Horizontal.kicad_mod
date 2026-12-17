@@ -1,0 +1,174 @@
+(footprint "GCT_FFC2B35-14-T_1x14-1MP_P0.50mm_Horizontal"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "GCT FFC2B35-14-T, 14 contacts 0.5mm, bottom contact, FPC 0.30mm, H=2.0mm. Lands per GCT drawing A3 25-Apr-2023. Contact 1 at left, cable entry +Y.")
+  (tags "FFC FPC GCT 14 0.5mm bottom contact")
+  (attr smd)
+  (property "Reference" "REF**"
+    (at 0 -2.2 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1))))
+  (property "Value" "FFC2B35-14-T"
+    (at 0 8 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1))))
+  (pad "1" smd rect
+    (at -3.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "2" smd rect
+    (at -2.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "3" smd rect
+    (at -2.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "4" smd rect
+    (at -1.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "5" smd rect
+    (at -1.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "6" smd rect
+    (at -0.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "7" smd rect
+    (at -0.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "8" smd rect
+    (at 0.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "9" smd rect
+    (at 0.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "10" smd rect
+    (at 1.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "11" smd rect
+    (at 1.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "12" smd rect
+    (at 2.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "13" smd rect
+    (at 2.75 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "14" smd rect
+    (at 3.25 0)
+    (size 0.3 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "MP" smd rect
+    (at -5.15 3.25)
+    (size 1.8 2.2)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "MP" smd rect
+    (at 5.15 3.25)
+    (size 1.8 2.2)
+    (layers "F.Cu" "F.Paste" "F.Mask"))
+  (fp_line
+    (start -5.7 0.85)
+    (end -5.7 6.45)
+    (stroke
+      (width 0.1)
+      (type default))
+    (layer "F.Fab"))
+  (fp_line
+    (start 5.7 0.85)
+    (end 5.7 6.45)
+    (stroke
+      (width 0.1)
+      (type default))
+    (layer "F.Fab"))
+  (fp_line
+    (start -5.7 0.85)
+    (end 5.7 0.85)
+    (stroke
+      (width 0.1)
+      (type default))
+    (layer "F.Fab"))
+  (fp_line
+    (start -5.7 6.45)
+    (end 5.7 6.45)
+    (stroke
+      (width 0.1)
+      (type default))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.05 1.05)
+    (end 4.05 1.05)
+    (stroke
+      (width 0.12)
+      (type default))
+    (layer "F.SilkS"))
+  (fp_line
+    (start -5.85 4.6)
+    (end -5.85 6.6)
+    (stroke
+      (width 0.12)
+      (type default))
+    (layer "F.SilkS"))
+  (fp_line
+    (start 5.85 4.6)
+    (end 5.85 6.6)
+    (stroke
+      (width 0.12)
+      (type default))
+    (layer "F.SilkS"))
+  (fp_line
+    (start -5.85 6.6)
+    (end 5.85 6.6)
+    (stroke
+      (width 0.12)
+      (type default))
+    (layer "F.SilkS"))
+  (fp_line
+    (start -3.55 -1.05)
+    (end -2.95 -1.05)
+    (stroke
+      (width 0.12)
+      (type default))
+    (layer "F.SilkS"))
+  (fp_line
+    (start -6.3 -0.9)
+    (end 6.3 -0.9)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 6.3 -0.9)
+    (end 6.3 6.85)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 6.3 6.85)
+    (end -6.3 6.85)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -6.3 6.85)
+    (end -6.3 -0.9)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd")))

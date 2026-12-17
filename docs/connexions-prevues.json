@@ -1024,24 +1024,29 @@
     "on_board": true
   },
   "J5": {
-    "value": "FH12-10S-0.5SH(55)",
+    "value": "FFC2B35-14-T",
     "sheet": "Interface.kicad_sch",
-    "symbol": "Project:FH12-10S-0.5SH_ST7789",
+    "symbol": "Project:GCT_FFC2B35-14-T_ST7789P3",
     "pins": {
-      "8": "+3V3",
-      "9": "/Interface/TFT_LEDA",
-      "10": "/Interface/TFT_LEDK",
-      "1": "GND",
-      "MP": "GND",
-      "2": "MAIN_EN",
-      "6": "SPI_MOSI",
-      "3": "SPI_SCK",
-      "5": "TFT_CS_N",
-      "4": "TFT_DC",
-      "7": null
+      "1": null,
+      "2": "GND",
+      "3": "TFT_LEDK",
+      "4": "TFT_LEDA",
+      "5": "GND",
+      "6": "MAIN_EN",
+      "7": "TFT_DC",
+      "8": "SPI_MOSI",
+      "9": "SPI_SCK",
+      "10": "+3V3",
+      "11": "+3V3",
+      "12": "TFT_CS_N",
+      "13": "GND",
+      "14": null,
+      "MP": "GND"
     },
-    "footprint": "Project:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
-    "on_board": true
+    "footprint": "Project:GCT_FFC2B35-14-T_1x14-1MP_P0.50mm_Horizontal",
+    "on_board": true,
+    "display": "ST7789P3 2.0 inch 240x320 14P"
   },
   "C36": {
     "value": "2.2uF 10V",

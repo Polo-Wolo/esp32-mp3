@@ -1585,7 +1585,7 @@
 	)
 	(text "Controle / Audio Bluetooth et USB"
 		(exclude_from_sim no)
-		(at 15 15 0)
+		(at 84.074 183.896 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1683,6 +1683,10 @@
 		(uuid "ce8b8f59-73f9-445b-838b-9bc8fd4f23f2")
 	)
 	(no_connect
+		(at 208.28 90.17)
+		(uuid "cfbfcb78-8607-4284-9170-73eaa11c3161")
+	)
+	(no_connect
 		(at 208.28 135.89)
 		(uuid "e5951f62-c92e-40c9-b38e-b3fece804f88")
 	)
@@ -1692,7 +1696,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 102.87) (xy 227.33 102.87)
+			(xy 208.28 102.87) (xy 215.9 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1992,16 +1996,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 90.17) (xy 215.9 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c63e3d1b-0f8a-4d9b-83a7-2297487da073")
-	)
-	(wire
-		(pts
 			(xy 147.32 87.63) (xy 139.7 87.63)
 		)
 		(stroke
@@ -2104,7 +2098,7 @@
 			)
 		)
 	)
-	(global_label "KEY_A"
+	(global_label "KEY_CENTER"
 		(shape bidirectional)
 		(at 215.9 87.63 0)
 		(effects
@@ -2270,28 +2264,6 @@
 		(uuid "307e44ff-ba7a-4948-b992-bc5d4c0b7a6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 127 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
-	(global_label "KEY_B"
-		(shape bidirectional)
-		(at 215.9 90.17 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "427bd238-e033-4af9-83d1-72044db6d044")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3569,7 +3541,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 227.33 102.87 90)
+		(at 215.9 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3579,7 +3551,7 @@
 		(dnp no)
 		(uuid "da4c8f08-32cc-46c6-8a70-00e88aec962b")
 		(property "Reference" "#PWR0204"
-			(at 226.06 98.37 0)
+			(at 214.63 98.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3590,7 +3562,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.172 102.87 90)
+			(at 221.742 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3600,7 +3572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 102.87 0)
+			(at 215.9 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3611,7 +3583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 102.87 0)
+			(at 215.9 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3622,7 +3594,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 227.33 102.87 0)
+			(at 215.9 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

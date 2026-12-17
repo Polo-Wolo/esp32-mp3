@@ -1,6 +1,7 @@
-LCD 10P Spliced :
-https://fr.aliexpress.com/item/1005012947694483.html?spm=a2g0o.productlist.main.17.65174164iOWBkI&algo_pvid=021644db-96b4-41c0-849d-566ac5d57423&pdp_ext_f=%7B%22order%22%3A%22141%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012947694483%7C_p_origin_prod%3A#nav-specification
+LCD 14P :
+https://fr.aliexpress.com/item/1005012658388684.html?spm=a2g0o.productlist.main.17.48b25bbek1EwAf&algo_pvid=4f60bbeb-5093-4e11-86df-4f473b26eac4&algo_exp_id=4f60bbeb-5093-4e11-86df-4f473b26eac4-22&pdp_ext_f=%7B%22order%22%3A%2240%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%212.70%212.70%21%21%212.82%212.82%21%4021038a9c17975103700072159e10c5%2112000058991012670%21sea%21FR%214502345541%21X%211%210%21n_tag%3A-29919%3Bd%3A9cf7b33e%3Bm03_new_user%3A-29895&curPageLogUid=PyO2R9Oozpfy&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012658388684%7C_p_origin_prod%3A#nav-specification
 
 Connector :
-FH12-10S-0.5SH(55) Farnell : 	1324540
-Commandé
+FFC2B35-14-T
+Farnell : 3933420
+https://fr.farnell.com/gct-global-connector-technology/ffc2b35-14-t/conn-ffc-fem-90-14-voies-1-rang/dp/3933420

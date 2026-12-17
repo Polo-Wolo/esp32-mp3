@@ -1,6 +1,6 @@
 # Baladeur MP3 - revision P2
 
-Schema KiCad 10 mis a jour le 12/12/2026, 7 pages A3 : vue d'ensemble et six feuilles
+Schema KiCad 10 mis a jour le 17/12/2026, 7 pages A3 : vue d'ensemble et six feuilles
 fonctionnelles. La revision P2 remplace les deux modules ESP32 par un
 ESP32-S31-WROOM-1-N16R16V. Le numero et l'UUID de U1 sont conserves.
 La conception reste a valider sur prototype.
@@ -15,7 +15,7 @@ La conception reste a valider sur prototype.
 | MicroSD | SDMMC slot 0 en 4 bits a 3,3 V, connexion directe au S31 via resistances serie 0R |
 | Audio | PCM5102A, filtres et couplages d'entree, PAM8908 et jack TRS stereo |
 | Regulation | TPS61085DGKR boost ~5 V, TLV62569DBVR buck 3,3 V, commande marche et retard EN |
-| Interface | Dalle ST7789 2,4 pouces 10P Spliced, connecteur Hirose FH12-10S-0.5SH(55) et commande LED par AO3400A, fleches et A/B TL3315NF160Q, boutons volume +/-, mesure batterie |
+| Interface | Dalle ST7789P3 IPS 2,0 pouces 14P, connecteur GCT FFC2B35-14-T et commande LED par AO3400A, fleches et A/B TL3315NF160Q, boutons volume +/-, mesure batterie |
 
 Les etiquettes globales de meme nom relient les feuilles et les composants.
 Tous les elements sont de vrais symboles connectes, avec broches et numerotation.
@@ -86,21 +86,24 @@ avant I2S ou avant encodage SBC.
 - Le pont batterie 330k/220k donne 0,4 x VBAT, soit 1,68 V a 4,2 V.
   Configurer et calibrer l'ADC1 du S31.
 
-- J5 est le connecteur Hirose FH12-10S-0.5SH(55), pas 0,5 mm, contacts
-  inferieurs, nappe 0,30 mm. Brochage Your Cee ST7789 10P Spliced :
-  1 GND, 2 RST, 3 SCL, 4 RS/DC, 5 CS, 6 SDA, 7 SDO, 8 VCC, 9 A, 10 K.
-  RST suit MAIN_EN ; SDO n'est pas utilise (ecriture SPI seule).
-  VCC est alimente en 3,3 V avec C36/C37. Les ancrages MP vont a GND.
-  Le retroeclairage est maintenant commande par Q1 AO3400A (1 G, 2 S, 3 D)
-  en commutation cote masse. TFT_BL est actif haut/PWM via R68=330R ;
-  R43=100k maintient la grille basse au reset. L'anode A recoit le 3,3 V
-  a travers R67=10R 1%, valeur initiale volontairement prudente. A Vf=3,0 V
-  et rail 3,305 V, le courant total calcule est environ 30 mA, pas une mesure.
-  Mesurer le courant et la luminosite avec la dalle reelle avant de modifier R67 ;
-  les limites et la dispersion Vf du retroeclairage ne sont pas specifiees dans
-  l'annonce. Verifier aussi la nappe 0,30 mm, le cote de contact, le renfort,
-  la longueur d'insertion et le sens de numerotation avant fabrication.
-  Le firmware doit utiliser un pilote ST7789 a la place du pilote ILI9341.
+- J5 est le GCT FFC2B35-14-T, Farnell 3933420 : 14 contacts au pas de
+  0,5 mm, contacts inferieurs, nappe 0,30 mm, hauteur du connecteur 2,0 mm.
+  Brochage de l'ecran JIE XIN IPS ST7789P3 2,0 pouces, 240x320 :
+  1 NC, 2 GND, 3 LEDK, 4 LEDA, 5 GND, 6 RESET, 7 DC, 8 SDA,
+  9 SCL, 10 VCC, 11 IOVCC, 12 CS, 13 GND, 14 NC.
+  RESET suit MAIN_EN ; SDA/SCL sont les donnees et l'horloge SPI,
+  et ne sont pas un bus I2C. NC1/NC14 restent ouverts, sans SDO.
+  VCC et IOVCC partagent le +3V3 et C36/C37 places pres de leurs broches.
+  Les trois GND de la dalle et les ancrages MP rejoignent GND.
+  Le retroeclairage conserve Q1 AO3400A, R67=10R, R68=330R et R43=100k.
+  TFT_BL est actif haut/PWM ; la valeur R67 reste initiale, faute de
+  courant nominal/Vf specifie par le vendeur. Mesurer le courant et la
+  luminosite sur la dalle reelle. Les limites du retroeclairage ne sont
+  pas deduites de la seule alimentation logique 2,8..3,3 V annoncee.
+  Le dessin vendeur indique un FPC de 0,30+/-0,05 mm et un pas de 0,5 mm.
+  Verifier le cote conducteur et l'arrivee de la broche 1 sur la pastille 1
+  du connecteur lors de l'integration mecanique. Le firmware utilise ST7789P3.
+  Sources et tableau de raccordement : docs/GCT-ST7789P3-14P.md.
 
 ## Empreintes a finaliser avant PCB
 
@@ -160,8 +163,8 @@ les zones d'antenne des modules. Realiser ensuite une revue avant fabrication.
 - [TLV62569, DBV-5, seuils EN et filtre de sortie](https://www.ti.com/lit/ds/symlink/tlv62569.pdf)
 - [PCM5102A](https://www.ti.com/lit/ds/symlink/pcm5102a.pdf)
 - [PAM8908, sorties de pompe et application casque](https://www.diodes.com/datasheet/download/PAM8908.pdf)
-- [Waveshare 18366](https://www.waveshare.com/product/displays/lcd-oled/2.4inch-lcd-module.htm)
-- [Schema du module ecran](https://files.waveshare.com/upload/1/18/2.4inch_LCD_Module_Sch.pdf)
+- [Ecran ST7789P3 2 pouces 14P](https://fr.aliexpress.com/item/1005012658388684.html)
+- [GCT FFC2B35](https://gct.co/connector/ffc2b35)
 
 L'architecture audio s'inspire de la BOM montree pour Poket ; ce schema est une
 nouvelle conception, sans copie des fichiers du depot Poket.
@@ -203,3 +206,12 @@ conserves dans docs/Buttons/. SW13/SW14 restent les commandes volume.
 Le TL3315NF160Q remplace le MPTSL-62K-V. Adapter la hauteur des poussoirs
 du boitier a sa hauteur de 0,55 mm. Les anciens fichiers MPTSL sont conserves
 pour historique et ne sont plus affectes aux composants du schema.
+
+
+## Mise a jour ecran du 17/12/2026
+
+Le connecteur J5 GCT FFC2B35-14-T remplace le Hirose 10 contacts pour
+la nouvelle dalle ST7789P3 2,0 pouces 14P. Les passifs, Q1 et les GPIO
+sont conserves. Symbole et empreinte sont locaux ; aucun modele 3D Hirose
+n'est reutilise pour le GCT. Les dessins sources sont dans docs/Display/.
+Les mentions FH12/10P du paragraphe historique du 16/12 concernent l'ancien ecran.

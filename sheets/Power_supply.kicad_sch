@@ -2204,7 +2204,7 @@
 	)
 	(text "Cible de calcul : 0.8A sur 3V3, SYS>=2.8V ; ne pas confondre courant de commutation et courant de sortie.\nArret : 5V_BOOST peut rester a SYS moins la diode ; BUCK_EN doit rester bas pour couper 3V3. Validation de stabilite et transitoires requise."
 		(exclude_from_sim no)
-		(at 39.37 225.552 0)
+		(at 30.226 259.588 0)
 		(effects
 			(font
 				(size 1 1)
@@ -2215,7 +2215,7 @@
 	)
 	(text "LiPo 1S protegee 4.2V, 1000mAh + NTC 103AT 10k sur cellule. Charge ~297mA (R11=3k).\nEN1/EN2=00 au reset : 100mA ; 10 apres autorisation USB : 500mA ; 11 : suspension.\nLe power-path reste alimente a l arret ; la feuille Regulation coupe les deux convertisseurs.\nPrevoir cuivre thermique et verifier la sonde, la charge et les transitoires sur prototype."
 		(exclude_from_sim no)
-		(at 281.178 72.39 0)
+		(at 184.15 104.648 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -2246,9 +2246,9 @@
 		)
 		(uuid "8727512d-28db-53b8-a5dd-8a4fd0ee5c08")
 	)
-	(text "Regulation / Boost 5V puis buck 3V3"
+	(text "Regulation / Boost 5V"
 		(exclude_from_sim no)
-		(at 31.242 128.778 0)
+		(at 45.974 227.33 0)
 		(effects
 			(font
 				(size 2 2)
@@ -2256,6 +2256,17 @@
 			(justify left)
 		)
 		(uuid "c5d0419f-d49b-4540-8553-ddaa0d868fb3")
+	)
+	(text "Buck 5V -> 3V3"
+		(exclude_from_sim no)
+		(at 221.742 225.552 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "ce207d14-a87c-4ec6-870b-948931d737e8")
 	)
 	(junction
 		(at 304.8 191.77)
@@ -2318,6 +2329,12 @@
 		(uuid "709a8adb-c6c3-4353-a91d-341b73c14206")
 	)
 	(junction
+		(at 275.59 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b383424-a0d4-4234-bace-16f5316fa5ac")
+	)
+	(junction
 		(at 304.8 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2370,6 +2387,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2376d99-bbcb-4170-a1d6-bb880e957cb7")
+	)
+	(junction
+		(at 281.94 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb8624a0-cb76-4cd4-9aa8-b54ee9d0fc2b")
 	)
 	(junction
 		(at 95.25 95.25)
@@ -2833,6 +2856,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 83.82) (xy 275.59 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61cfb50d-74a7-42ca-8be8-57c3342bdfb3")
+	)
+	(wire
+		(pts
 			(xy 36.83 96.52) (xy 36.83 107.95)
 		)
 		(stroke
@@ -3003,6 +3036,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 63.5) (xy 275.59 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8755ac19-bbce-42b9-9138-729fa2e0ca09")
+	)
+	(wire
+		(pts
 			(xy 223.52 181.61) (xy 223.52 187.96)
 		)
 		(stroke
@@ -3093,6 +3136,16 @@
 	)
 	(wire
 		(pts
+			(xy 281.94 83.82) (xy 281.94 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "936d03ba-7efc-4ed3-b9a6-9c03a848029c")
+	)
+	(wire
+		(pts
 			(xy 114.3 147.32) (xy 114.3 149.86)
 		)
 		(stroke
@@ -3130,6 +3183,16 @@
 			(type default)
 		)
 		(uuid "9dbc66e9-6597-4604-8cd0-f4d3a56ea5df")
+	)
+	(wire
+		(pts
+			(xy 281.94 73.66) (xy 287.02 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec4c9bc-9093-423f-b1a9-76859d02e0bb")
 	)
 	(wire
 		(pts
@@ -3203,6 +3266,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 72.39) (xy 275.59 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaf2293b-ed2b-4b82-b661-ecdc9e41574e")
+	)
+	(wire
+		(pts
 			(xy 243.84 161.29) (xy 243.84 162.56)
 		)
 		(stroke
@@ -3220,6 +3293,16 @@
 			(type default)
 		)
 		(uuid "ae4fc601-8bb1-517c-822f-39224c0afe29")
+	)
+	(wire
+		(pts
+			(xy 281.94 73.66) (xy 281.94 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae875c25-6bf5-4c54-80e2-672541ad9a8f")
 	)
 	(wire
 		(pts
@@ -3403,6 +3486,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 73.66) (xy 281.94 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d850e592-de3e-4e25-8ec4-3aa97c0ff787")
+	)
+	(wire
+		(pts
 			(xy 218.44 72.39) (xy 219.71 72.39)
 		)
 		(stroke
@@ -3525,6 +3618,28 @@
 		(uuid "2dcb914b-54c1-4a38-bd72-fb39d5f4ba6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 231.14 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape bidirectional)
+		(at 275.59 63.5 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "3507a87d-c96e-4d9b-96f0-646970081ff5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.59 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3745,6 +3860,28 @@
 		(uuid "d03fa41a-d0c1-493a-b5ec-d1fb7d6b0d74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 130.81 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "BAT_ADC"
+		(shape bidirectional)
+		(at 287.02 73.66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d113dfb1-0d36-4049-99cf-7fae0eb22566")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.02 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5356,6 +5493,86 @@
 	)
 	(symbol
 		(lib_id "Project:R")
+		(at 275.59 80.01 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cf1deed-bc69-4ce3-8354-04c904a30036")
+		(property "Reference" "R41"
+			(at 271.78 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220k 1%"
+			(at 271.78 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:R_0603_1608Metric"
+			(at 275.59 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "453fcfa2-3025-41e6-867e-425ef0d082cd")
+		)
+		(pin "2"
+			(uuid "f1d28b4d-601a-4709-b92b-1424bec09e03")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Project:R")
 		(at 46.99 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -5914,6 +6131,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 281.94 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57ae3280-d2b4-4724-90e2-6fca2b01571c")
+		(property "Reference" "#PWR0108"
+			(at 281.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb7bed5b-b2c9-4b3e-8a35-6dee5b00b17a")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Project:R")
 		(at 67.31 92.71 0)
 		(unit 1)
@@ -6384,6 +6679,84 @@
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
 					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 275.59 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77faf742-22f9-453f-a4b6-f8fd618a7ab5")
+		(property "Reference" "#PWR0107"
+			(at 275.59 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 275.59 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 275.59 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d915e10-8862-417e-bc0f-b7fe01217d90")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -8679,6 +9052,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Project:C")
+		(at 281.94 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7758987-d1bf-4f35-9827-0a2f178f3975")
+		(property "Reference" "C39"
+			(at 285.75 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 10V"
+			(at 285.75 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:C_0603_1608Metric"
+			(at 281.94 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 281.94 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de2b7116-9c33-4e66-b8c8-3123a67e060f")
+		)
+		(pin "2"
+			(uuid "09537119-97cd-4300-bdb5-673d6767d3d9")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Project:R")
 		(at 232.41 181.61 90)
 		(unit 1)
@@ -8911,6 +9364,86 @@
 			(project "KiCAD_MP3"
 				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
 					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Project:R")
+		(at 275.59 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f15df13a-178c-4694-af6d-ebbbc687b23b")
+		(property "Reference" "R40"
+			(at 279.4 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330k 1%"
+			(at 279.4 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Project:R_0603_1608Metric"
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24199e56-23bb-4969-9d31-9592dd1e3a00")
+		)
+		(pin "2"
+			(uuid "68031f49-cb79-4c8b-99f2-41a75880a324")
+		)
+		(instances
+			(project "KiCAD_MP3"
+				(path "/eb4f6c43-7a73-4096-8ce6-b581bbff2f96/7d86cf91-ca01-532d-9356-0bf1d54f2320"
+					(reference "R40")
 					(unit 1)
 				)
 			)
